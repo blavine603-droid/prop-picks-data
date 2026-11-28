@@ -1,58 +1,40 @@
 {
- "updated": "Fri, Nov 27, 2026",
- "date": "2026-11-27",
+ "updated": "Sat, Nov 28, 2026",
+ "date": "2026-11-28",
  "record": {
-  "W": 77,
-  "L": 82
+  "W": 78,
+  "L": 86
  },
  "noPick": null,
  "picks": [
   {
-   "date": "2026-11-27",
-   "player": "Scottie Barnes",
-   "prop": "Under 25.5 Points",
-   "odds": "-117",
-   "matchup": "BKN Nets at TOR Raptors",
-   "venue": "Scotiabank Arena",
-   "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "DraftKings",
-    "line": 25.5,
-    "price": -110
-   },
-   "oddsAt": "5:51 PM ET"
-  },
-  {
-   "date": "2026-11-27",
-   "player": "Isaiah Joe",
-   "prop": "Under 21.5 Pts+Reb+Ast",
-   "odds": "-111",
-   "matchup": "MIL Bucks at DET Pistons",
-   "venue": "Little Caesars Arena",
-   "time": "7:30 PM ET",
+   "date": "2026-11-28",
+   "player": "Buddy Hield",
+   "prop": "Under 20.5 Pts+Reb+Ast",
+   "odds": "-104",
+   "matchup": "IND Pacers at CHI Bulls",
+   "venue": "United Center",
+   "time": "8:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 21.5,
-    "price": -125
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 21.5,
+    "line": 20.5,
     "price": -110
    },
-   "oddsAt": "5:51 PM ET"
+   "best": {
+    "book": "Hard Rock",
+    "line": 20.5,
+    "price": -105
+   },
+   "oddsAt": "5:50 PM ET"
   },
   {
-   "date": "2026-11-27",
-   "player": "Cedric Coward",
-   "prop": "Under 27.5 Pts+Reb+Ast",
-   "odds": "-118",
-   "matchup": "MEM Grizzlies at MIN Timberwolves",
-   "venue": "Target Center",
+   "date": "2026-11-28",
+   "player": "Alperen Sengun",
+   "prop": "Under 27.5 Pts+Ast",
+   "odds": "-114",
+   "matchup": "PHI 76ers at HOU Rockets",
+   "venue": "Toyota Center (Houston)",
    "time": "8:30 PM ET",
    "result": null,
    "detail": null,
@@ -65,7 +47,58 @@
     "line": 27.5,
     "price": -114
    },
-   "oddsAt": "5:51 PM ET"
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-28",
+   "player": "Shai Gilgeous-Alexander",
+   "prop": "Over 4.5 Rebounds",
+   "odds": "+115",
+   "matchup": "OKC Thunder at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "DraftKings",
+    "line": 4.5,
+    "price": 115
+   },
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-27",
+   "player": "Scottie Barnes",
+   "prop": "Under 25.5 Points",
+   "odds": "-117",
+   "matchup": "BKN Nets at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": "L",
+   "detail": "34 points (36 min; TOR 124 BKN 100)"
+  },
+  {
+   "date": "2026-11-27",
+   "player": "Isaiah Joe",
+   "prop": "Under 21.5 Pts+Reb+Ast",
+   "odds": "-111",
+   "matchup": "MIL Bucks at DET Pistons",
+   "venue": "Little Caesars Arena",
+   "time": "7:30 PM ET",
+   "result": "L",
+   "detail": "26 pts+reb+ast (27 min; DET 113 MIL 98)"
+  },
+  {
+   "date": "2026-11-27",
+   "player": "Cedric Coward",
+   "prop": "Under 27.5 Pts+Reb+Ast",
+   "odds": "-118",
+   "matchup": "MEM Grizzlies at MIN Timberwolves",
+   "venue": "Target Center",
+   "time": "8:30 PM ET",
+   "result": "L",
+   "detail": "28 pts+reb+ast (28 min; MIN 109 MEM 114)"
   },
   {
    "date": "2026-11-27",
@@ -75,18 +108,8 @@
    "matchup": "DEN Nuggets at UTAH Jazz",
    "venue": "Delta Center",
    "time": "9:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 12.5,
-    "price": -130
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 12.5,
-    "price": -125
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "L",
+   "detail": "12 pts+reb+ast (22 min; UTAH 107 DEN 120)"
   },
   {
    "date": "2026-11-27",
@@ -96,15 +119,8 @@
    "matchup": "BKN Nets at TOR Raptors",
    "venue": "Scotiabank Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "FanDuel",
-    "line": 31.5,
-    "price": -104
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "W",
+   "detail": "31 pts+reb+ast (31 min; TOR 124 BKN 100)"
   },
   {
    "date": "2026-11-24",
