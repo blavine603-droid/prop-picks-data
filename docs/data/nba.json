@@ -1,11 +1,11 @@
 {
- "updated": "Sat, Nov 28, 2026",
- "date": "2026-11-28",
+ "updated": "Sun, Nov 29, 2026",
+ "date": "2026-11-29",
  "record": {
-  "W": 78,
-  "L": 86
+  "W": 79,
+  "L": 88
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-11-28",
@@ -15,18 +15,8 @@
    "matchup": "IND Pacers at CHI Bulls",
    "venue": "United Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 20.5,
-    "price": -110
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 20.5,
-    "price": -105
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "33 pts+reb+ast (32 min; CHI 108 IND 107)"
   },
   {
    "date": "2026-11-28",
@@ -36,18 +26,8 @@
    "matchup": "PHI 76ers at HOU Rockets",
    "venue": "Toyota Center (Houston)",
    "time": "8:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 27.5,
-    "price": -130
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 27.5,
-    "price": -114
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "25 pts+ast (31 min; HOU 131 PHI 93)"
   },
   {
    "date": "2026-11-28",
@@ -57,15 +37,8 @@
    "matchup": "OKC Thunder at MIL Bucks",
    "venue": "Fiserv Forum",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "DraftKings",
-    "line": 4.5,
-    "price": 115
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "0 rebounds (35 min; MIL 119 OKC 111)"
   },
   {
    "date": "2026-11-27",

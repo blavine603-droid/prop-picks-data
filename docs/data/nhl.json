@@ -1,11 +1,11 @@
 {
- "updated": "Sat, Nov 28, 2026",
- "date": "2026-11-28",
+ "updated": "Sun, Nov 29, 2026",
+ "date": "2026-11-29",
  "record": {
-  "W": 56,
-  "L": 31
+  "W": 59,
+  "L": 32
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-11-28",
@@ -15,15 +15,8 @@
    "matchup": "CGY Flames at NYR Rangers",
    "venue": "Madison Square Garden",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Bally Bet",
-    "line": 2.5,
-    "price": -162
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "1 SOG (21:39 TOI; CGY 0-1 NYR)"
   },
   {
    "date": "2026-11-28",
@@ -33,15 +26,8 @@
    "matchup": "WSH Capitals at STL Blues",
    "venue": "Enterprise Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Bally Bet",
-    "line": 2.5,
-    "price": -165
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "1 SOG (14:28 TOI; WSH 4-1 STL)"
   },
   {
    "date": "2026-11-28",
@@ -51,15 +37,8 @@
    "matchup": "NSH Predators at DET Red Wings",
    "venue": "Little Caesars Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 0.5,
-    "price": -375
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "1 ast (24:38 TOI; NSH 3-2 DET)"
   },
   {
    "date": "2026-11-28",
@@ -69,8 +48,8 @@
    "matchup": "ANA Ducks at LAK Kings",
    "venue": "Crypto.com Arena",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null
+   "result": "W",
+   "detail": "0 ast (13:30 TOI; ANA 4-5 LAK)"
   },
   {
    "date": "2026-11-27",
