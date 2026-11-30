@@ -1,12 +1,117 @@
 {
- "updated": "Sun, Nov 29, 2026",
- "date": "2026-11-29",
+ "updated": "Mon, Nov 30, 2026",
+ "date": "2026-11-30",
  "record": {
   "W": 79,
   "L": 88
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-11-30",
+   "player": "Luke Kornet",
+   "prop": "Under 16.5 Pts+Reb",
+   "odds": "-101",
+   "matchup": "SA Spurs at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 16.5,
+    "price": -125
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 16.5,
+    "price": -105
+   },
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Kel'el Ware",
+   "prop": "Under 12.5 Points",
+   "odds": "-105",
+   "matchup": "SA Spurs at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 12.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 12.5,
+    "price": -105
+   },
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Coby White",
+   "prop": "Under 27.5 Pts+Reb+Ast",
+   "odds": "-120",
+   "matchup": "WSH Wizards at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 27.5,
+    "price": -125
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 27.5,
+    "price": -120
+   },
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Jayson Tatum",
+   "prop": "Under 34.5 Pts+Ast",
+   "odds": "-109",
+   "matchup": "BOS Celtics at DAL Mavericks",
+   "venue": "American Airlines Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 34.5,
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 34.5,
+    "price": -109
+   },
+   "oddsAt": "5:50 PM ET"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Isaiah Joe",
+   "prop": "Under 18.5 Pts+Ast",
+   "odds": "-109",
+   "matchup": "DEN Nuggets at DET Pistons",
+   "venue": "Little Caesars Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 18.5,
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 18.5,
+    "price": -111
+   },
+   "oddsAt": "5:50 PM ET"
+  },
   {
    "date": "2026-11-28",
    "player": "Buddy Hield",
