@@ -1,12 +1,117 @@
 {
- "updated": "Mon, Nov 30, 2026",
- "date": "2026-11-30",
+ "updated": "Tue, Dec 1, 2026",
+ "date": "2026-12-01",
  "record": {
-  "W": 79,
-  "L": 88
+  "W": 81,
+  "L": 91
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-01",
+   "player": "Joel Embiid",
+   "prop": "Over 4.5 Assists",
+   "odds": "+116",
+   "matchup": "MEM Grizzlies at PHI 76ers",
+   "venue": "Xfinity Mobile Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 4.5,
+    "price": 115
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 4.5,
+    "price": 125
+   },
+   "oddsAt": "5:51 PM ET"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Rui Hachimura",
+   "prop": "Under 21.5 Pts+Reb+Ast",
+   "odds": "-117",
+   "matchup": "LAC Clippers at PHX Suns",
+   "venue": "Mortgage Matchup Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 21.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 21.5,
+    "price": -106
+   },
+   "oddsAt": "5:51 PM ET"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Terrence Shannon",
+   "prop": "Under 22.5 Pts+Reb+Ast",
+   "odds": "-114",
+   "matchup": "MIN Timberwolves at POR Trail Blazers",
+   "venue": "Moda Center",
+   "time": "11:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 22.5,
+    "price": -120
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 22.5,
+    "price": -110
+   },
+   "oddsAt": "5:51 PM ET"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Buddy Hield",
+   "prop": "Under 19.5 Pts+Reb+Ast",
+   "odds": "-106",
+   "matchup": "NY Knicks at CHI Bulls",
+   "venue": "United Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 19.5,
+    "price": -115
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 19.5,
+    "price": -105
+   },
+   "oddsAt": "5:51 PM ET"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Bobby Portis",
+   "prop": "Over 6.5 Points",
+   "odds": "-113",
+   "matchup": "ATL Hawks at MIA Heat",
+   "venue": "Kaseya Center",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -125
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 6.5,
+    "price": -111
+   },
+   "oddsAt": "5:51 PM ET"
+  },
   {
    "date": "2026-11-30",
    "player": "Luke Kornet",
@@ -15,18 +120,8 @@
    "matchup": "SA Spurs at MIL Bucks",
    "venue": "Fiserv Forum",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 16.5,
-    "price": -125
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 16.5,
-    "price": -105
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "8 pts+reb (23 min; MIL 132 SA 125)"
   },
   {
    "date": "2026-11-30",
@@ -36,18 +131,8 @@
    "matchup": "SA Spurs at MIL Bucks",
    "venue": "Fiserv Forum",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 12.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 12.5,
-    "price": -105
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "20 points (29 min; MIL 132 SA 125)"
   },
   {
    "date": "2026-11-30",
@@ -57,18 +142,8 @@
    "matchup": "WSH Wizards at CHA Hornets",
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 27.5,
-    "price": -125
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 27.5,
-    "price": -120
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "36 pts+reb+ast (31 min; CHA 115 WSH 103)"
   },
   {
    "date": "2026-11-30",
@@ -78,18 +153,8 @@
    "matchup": "BOS Celtics at DAL Mavericks",
    "venue": "American Airlines Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 34.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 34.5,
-    "price": -109
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "32 pts+ast (33 min; DAL 101 BOS 125)"
   },
   {
    "date": "2026-11-30",
@@ -99,18 +164,8 @@
    "matchup": "DEN Nuggets at DET Pistons",
    "venue": "Little Caesars Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 18.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 18.5,
-    "price": -111
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "L",
+   "detail": "28 pts+ast (31 min; DET 112 DEN 99)"
   },
   {
    "date": "2026-11-28",

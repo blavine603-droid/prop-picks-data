@@ -1,12 +1,41 @@
 {
- "updated": "Mon, Nov 30, 2026",
- "date": "2026-11-30",
+ "updated": "Tue, Dec 1, 2026",
+ "date": "2026-12-01",
  "record": {
-  "W": 59,
+  "W": 61,
   "L": 32
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-01",
+   "player": "Connor Murphy",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-200",
+   "matchup": "BUF Sabres at EDM Oilers",
+   "venue": "Rogers Place",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 1.5,
+    "price": -200
+   },
+   "oddsAt": "5:51 PM ET"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Jean-Gabriel Pageau",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-210",
+   "matchup": "FLA Panthers at NYI Islanders",
+   "venue": "UBS Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null
+  },
   {
    "date": "2026-11-30",
    "player": "Bryan Rust",
@@ -15,15 +44,8 @@
    "matchup": "CBJ Blue Jackets at PIT Penguins",
    "venue": "PPG Paints Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Hard Rock",
-    "line": 2.5,
-    "price": -150
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "2 SOG (19:13 TOI; CBJ 5-3 PIT)"
   },
   {
    "date": "2026-11-30",
@@ -33,15 +55,8 @@
    "matchup": "CHI Blackhawks at WPG Jets",
    "venue": "Canada Life Centre",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 1.5,
-    "price": -165
-   },
-   "oddsAt": "5:50 PM ET"
+   "result": "W",
+   "detail": "1 SOG (16:15 TOI; CHI 3-2 WPG)"
   },
   {
    "date": "2026-11-28",
