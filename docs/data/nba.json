@@ -19,41 +19,20 @@
    "detail": null,
    "fliff": {
     "line": 16.5,
-    "price": -130
+    "price": -135
    },
    "best": {
     "book": "ESPN BET",
     "line": 16.5,
     "price": -115
    },
-   "oddsAt": "12:17 PM ET"
-  },
-  {
-   "date": "2026-12-04",
-   "player": "Cooper Flagg",
-   "prop": "Under 38.5 Pts+Reb+Ast",
-   "odds": "-110",
-   "matchup": "SA Spurs at DAL Mavericks",
-   "venue": "American Airlines Center",
-   "time": "9:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 38.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 38.5,
-    "price": -106
-   },
-   "oddsAt": "12:17 PM ET"
+   "oddsAt": "5:45 PM ET"
   },
   {
    "date": "2026-12-04",
    "player": "Dyson Daniels",
    "prop": "Under 5.5 Assists",
-   "odds": "+115",
+   "odds": "+111",
    "matchup": "PHI 76ers at ATL Hawks",
    "venue": "State Farm Arena",
    "time": "7:00 PM ET",
@@ -64,17 +43,17 @@
     "price": 105
    },
    "best": {
-    "book": "DraftKings",
+    "book": "FanDuel",
     "line": 5.5,
-    "price": 115
+    "price": 116
    },
-   "oddsAt": "12:17 PM ET"
+   "oddsAt": "5:45 PM ET"
   },
   {
    "date": "2026-12-04",
    "player": "Keldon Johnson",
    "prop": "Over 11.5 Pts+Reb",
-   "odds": "-115",
+   "odds": "-114",
    "matchup": "SA Spurs at DAL Mavericks",
    "venue": "American Airlines Center",
    "time": "9:30 PM ET",
@@ -82,14 +61,35 @@
    "detail": null,
    "fliff": {
     "line": 11.5,
-    "price": -125
+    "price": -120
    },
    "best": {
     "book": "Bally Bet",
     "line": 11.5,
-    "price": -108
+    "price": -103
    },
-   "oddsAt": "12:17 PM ET"
+   "oddsAt": "5:45 PM ET"
+  },
+  {
+   "date": "2026-12-04",
+   "player": "Cooper Flagg",
+   "prop": "Under 37.5 Pts+Reb+Ast",
+   "odds": "-116",
+   "matchup": "SA Spurs at DAL Mavericks",
+   "venue": "American Airlines Center",
+   "time": "9:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 37.5,
+    "price": -125
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 37.5,
+    "price": -105
+   },
+   "oddsAt": "5:45 PM ET"
   },
   {
    "date": "2026-12-03",
