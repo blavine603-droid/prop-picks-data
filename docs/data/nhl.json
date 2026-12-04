@@ -1,12 +1,48 @@
 {
- "updated": "Thu, Dec 3, 2026",
- "date": "2026-12-03",
+ "updated": "Fri, Dec 4, 2026",
+ "date": "2026-12-04",
  "record": {
-  "W": 61,
-  "L": 34
+  "W": 63,
+  "L": 37
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-04",
+   "player": "Drew O'Connor",
+   "prop": "Under 0.5 Assists",
+   "odds": "-286",
+   "matchup": "BUF Sabres at VAN Canucks",
+   "venue": "Rogers Arena",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 0.5,
+    "price": -400
+   },
+   "oddsAt": "12:17 PM ET"
+  },
+  {
+   "date": "2026-12-04",
+   "player": "Teuvo Teravainen",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-210",
+   "matchup": "CHI Blackhawks at STL Blues",
+   "venue": "Enterprise Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Bally Bet",
+    "line": 1.5,
+    "price": -182
+   },
+   "oddsAt": "12:17 PM ET"
+  },
   {
    "date": "2026-12-03",
    "player": "Mathieu Joseph",
@@ -15,15 +51,8 @@
    "matchup": "WSH Capitals at EDM Oilers",
    "venue": "Rogers Place",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 1.5,
-    "price": -200
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "W",
+   "detail": "1 SOG (15:19 TOI; WSH 2-4 EDM)"
   },
   {
    "date": "2026-12-03",
@@ -33,8 +62,8 @@
    "matchup": "NJD Devils at OTT Senators",
    "venue": "Canadian Tire Centre",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null
+   "result": "L",
+   "detail": "1 ast (11:41 TOI; NJD 5-1 OTT)"
   },
   {
    "date": "2026-12-03",
@@ -44,18 +73,8 @@
    "matchup": "FLA Panthers at TOR Maple Leafs",
    "venue": "Scotiabank Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 0.5,
-    "price": 105
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 0.5,
-    "price": 115
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "W",
+   "detail": "1 pts (13:46 TOI; FLA 2-1 TOR)"
   },
   {
    "date": "2026-12-03",
@@ -65,18 +84,8 @@
    "matchup": "FLA Panthers at TOR Maple Leafs",
    "venue": "Scotiabank Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 0.5,
-    "price": -130
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 0.5,
-    "price": -115
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "L",
+   "detail": "0 pts (15:36 TOI; FLA 2-1 TOR)"
   },
   {
    "date": "2026-12-03",
@@ -86,15 +95,8 @@
    "matchup": "NJD Devils at OTT Senators",
    "venue": "Canadian Tire Centre",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "FanDuel",
-    "line": 3.5,
-    "price": 134
-   },
-   "oddsAt": "5:51 PM ET"
+   "result": "L",
+   "detail": "2 SOG (21:29 TOI; NJD 5-1 OTT)"
   },
   {
    "date": "2026-12-01",
