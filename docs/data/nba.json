@@ -1,12 +1,96 @@
 {
- "updated": "Fri, Dec 4, 2026",
- "date": "2026-12-04",
+ "updated": "Sat, Dec 5, 2026",
+ "date": "2026-12-05",
  "record": {
-  "W": 87,
-  "L": 94
+  "W": 90,
+  "L": 95
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-05",
+   "player": "Isaiah Joe",
+   "prop": "Under 21.5 Pts+Reb+Ast",
+   "odds": "-108",
+   "matchup": "BOS Celtics at DET Pistons",
+   "venue": "Little Caesars Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 20.5,
+    "price": -110
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 21.5,
+    "price": -108
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-05",
+   "player": "Deni Avdija",
+   "prop": "Under 26.5 Points",
+   "odds": "-119",
+   "matchup": "MEM Grizzlies at POR Trail Blazers",
+   "venue": "Moda Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 26.5,
+    "price": -119
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-05",
+   "player": "Jayson Tatum",
+   "prop": "Under 32.5 Pts+Ast",
+   "odds": "-114",
+   "matchup": "BOS Celtics at DET Pistons",
+   "venue": "Little Caesars Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 32.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 32.5,
+    "price": -112
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-05",
+   "player": "Cedric Coward",
+   "prop": "Under 20.5 Pts+Ast",
+   "odds": "-106",
+   "matchup": "MEM Grizzlies at POR Trail Blazers",
+   "venue": "Moda Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 20.5,
+    "price": -115
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 20.5,
+    "price": -106
+   },
+   "oddsAt": "5:46 PM ET"
+  },
   {
    "date": "2026-12-04",
    "player": "Dominick Barlow",
@@ -15,18 +99,8 @@
    "matchup": "PHI 76ers at ATL Hawks",
    "venue": "State Farm Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 16.5,
-    "price": -135
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 16.5,
-    "price": -115
-   },
-   "oddsAt": "5:45 PM ET"
+   "result": "W",
+   "detail": "13 pts+reb+ast (25 min; ATL 107 PHI 98)"
   },
   {
    "date": "2026-12-04",
@@ -36,18 +110,8 @@
    "matchup": "PHI 76ers at ATL Hawks",
    "venue": "State Farm Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 5.5,
-    "price": 105
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 5.5,
-    "price": 116
-   },
-   "oddsAt": "5:45 PM ET"
+   "result": "W",
+   "detail": "3 assists (38 min; ATL 107 PHI 98)"
   },
   {
    "date": "2026-12-04",
@@ -57,18 +121,8 @@
    "matchup": "SA Spurs at DAL Mavericks",
    "venue": "American Airlines Center",
    "time": "9:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 11.5,
-    "price": -120
-   },
-   "best": {
-    "book": "Bally Bet",
-    "line": 11.5,
-    "price": -103
-   },
-   "oddsAt": "5:45 PM ET"
+   "result": "W",
+   "detail": "13 pts+reb (21 min; DAL 122 SA 129)"
   },
   {
    "date": "2026-12-04",
@@ -78,18 +132,8 @@
    "matchup": "SA Spurs at DAL Mavericks",
    "venue": "American Airlines Center",
    "time": "9:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 37.5,
-    "price": -125
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 37.5,
-    "price": -105
-   },
-   "oddsAt": "5:45 PM ET"
+   "result": "L",
+   "detail": "53 pts+reb+ast (41 min; DAL 122 SA 129)"
   },
   {
    "date": "2026-12-03",
