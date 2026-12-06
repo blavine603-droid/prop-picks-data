@@ -1,12 +1,33 @@
 {
- "updated": "Sat, Dec 5, 2026",
- "date": "2026-12-05",
+ "updated": "Sun, Dec 6, 2026",
+ "date": "2026-12-06",
  "record": {
-  "W": 90,
-  "L": 95
+  "W": 92,
+  "L": 97
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-06",
+   "player": "Kris Dunn",
+   "prop": "Over 6.5 Reb+Ast",
+   "odds": "-102",
+   "matchup": "LAC Clippers at MIN Timberwolves",
+   "venue": "Target Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -110
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 6.5,
+    "price": 102
+   },
+   "oddsAt": "5:45 PM ET"
+  },
   {
    "date": "2026-12-05",
    "player": "Isaiah Joe",
@@ -15,18 +36,8 @@
    "matchup": "BOS Celtics at DET Pistons",
    "venue": "Little Caesars Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 20.5,
-    "price": -110
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 21.5,
-    "price": -108
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "L",
+   "detail": "22 pts+reb+ast (32 min; DET 103 BOS 117)"
   },
   {
    "date": "2026-12-05",
@@ -36,18 +47,8 @@
    "matchup": "MEM Grizzlies at POR Trail Blazers",
    "venue": "Moda Center",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 25.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 26.5,
-    "price": -119
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "W",
+   "detail": "23 points (39 min; POR 88 MEM 102)"
   },
   {
    "date": "2026-12-05",
@@ -57,18 +58,8 @@
    "matchup": "BOS Celtics at DET Pistons",
    "venue": "Little Caesars Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 32.5,
-    "price": -120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 32.5,
-    "price": -112
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "L",
+   "detail": "33 pts+ast (37 min; DET 103 BOS 117)"
   },
   {
    "date": "2026-12-05",
@@ -78,18 +69,8 @@
    "matchup": "MEM Grizzlies at POR Trail Blazers",
    "venue": "Moda Center",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 20.5,
-    "price": -115
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 20.5,
-    "price": -106
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "W",
+   "detail": "11 pts+ast (28 min; POR 88 MEM 102)"
   },
   {
    "date": "2026-12-04",
