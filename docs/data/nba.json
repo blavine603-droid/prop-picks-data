@@ -1,12 +1,114 @@
 {
- "updated": "Sun, Dec 6, 2026",
- "date": "2026-12-06",
+ "updated": "Mon, Dec 7, 2026",
+ "date": "2026-12-07",
  "record": {
-  "W": 92,
+  "W": 93,
   "L": 97
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-07",
+   "player": "Saddiq Bey",
+   "prop": "Over 4.5 Rebounds",
+   "odds": "+119",
+   "matchup": "GS Warriors at NO Pelicans",
+   "venue": "Smoothie King Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 4.5,
+    "price": 105
+   },
+   "best": {
+    "book": "Bally Bet",
+    "line": 4.5,
+    "price": 120
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Buddy Hield",
+   "prop": "Under 21.5 Pts+Reb+Ast",
+   "odds": "-118",
+   "matchup": "BKN Nets at CHI Bulls",
+   "venue": "United Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 21.5,
+    "price": -130
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 21.5,
+    "price": -115
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Brandon Miller",
+   "prop": "Under 19.5 Points",
+   "odds": "-106",
+   "matchup": "CHA Hornets at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 19.5,
+    "price": -115
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 19.5,
+    "price": -105
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Pelle Larsson",
+   "prop": "Over 13.5 Pts+Reb",
+   "odds": "+100",
+   "matchup": "MIA Heat at IND Pacers",
+   "venue": "Gainbridge Fieldhouse",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "ESPN BET",
+    "line": 14.5,
+    "price": -145
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Andrew Nembhard",
+   "prop": "Over 6.5 Assists",
+   "odds": "+108",
+   "matchup": "MIA Heat at IND Pacers",
+   "venue": "Gainbridge Fieldhouse",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": 105
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 6.5,
+    "price": 116
+   },
+   "oddsAt": "5:46 PM ET"
+  },
   {
    "date": "2026-12-06",
    "player": "Kris Dunn",
@@ -15,18 +117,8 @@
    "matchup": "LAC Clippers at MIN Timberwolves",
    "venue": "Target Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 6.5,
-    "price": -110
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 6.5,
-    "price": 102
-   },
-   "oddsAt": "5:45 PM ET"
+   "result": "W",
+   "detail": "8 reb+ast (21 min; MIN 105 LAC 104)"
   },
   {
    "date": "2026-12-05",

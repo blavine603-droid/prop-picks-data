@@ -1,12 +1,23 @@
 {
- "updated": "Sun, Dec 6, 2026",
- "date": "2026-12-06",
+ "updated": "Mon, Dec 7, 2026",
+ "date": "2026-12-07",
  "record": {
   "W": 67,
   "L": 38
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-07",
+   "player": "Drew O'Connor",
+   "prop": "Under 0.5 Assists",
+   "odds": "-295",
+   "matchup": "WSH Capitals at VAN Canucks",
+   "venue": "Rogers Arena",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null
+  },
   {
    "date": "2026-12-05",
    "player": "Nils Lundkvist",
