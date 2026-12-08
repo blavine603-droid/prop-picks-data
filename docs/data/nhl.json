@@ -1,12 +1,66 @@
 {
- "updated": "Mon, Dec 7, 2026",
- "date": "2026-12-07",
+ "updated": "Tue, Dec 8, 2026",
+ "date": "2026-12-08",
  "record": {
-  "W": 67,
+  "W": 68,
   "L": 38
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-08",
+   "player": "Mathieu Joseph",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-250",
+   "matchup": "EDM Oilers at MIN Wild",
+   "venue": "Grand Casino Arena",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 1.5,
+    "price": -250
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-08",
+   "player": "Bobby McMann",
+   "prop": "Over 1.5 Shots on Goal",
+   "odds": "-127",
+   "matchup": "SEA Kraken at SJS Sharks",
+   "venue": "SAP Center at San Jose",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Bally Bet",
+    "line": 1.5,
+    "price": -127
+   },
+   "oddsAt": "5:46 PM ET"
+  },
+  {
+   "date": "2026-12-08",
+   "player": "Ross Colton",
+   "prop": "Over 1.5 Shots on Goal",
+   "odds": "-105",
+   "matchup": "NSH Predators at CGY Flames",
+   "venue": "Scotiabank Saddledome",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Bally Bet",
+    "line": 1.5,
+    "price": 102
+   },
+   "oddsAt": "5:46 PM ET"
+  },
   {
    "date": "2026-12-07",
    "player": "Drew O'Connor",
@@ -15,8 +69,8 @@
    "matchup": "WSH Capitals at VAN Canucks",
    "venue": "Rogers Arena",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null
+   "result": "W",
+   "detail": "0 ast (15:58 TOI; WSH 4-2 VAN)"
   },
   {
    "date": "2026-12-05",
