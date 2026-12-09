@@ -1,11 +1,11 @@
 {
- "updated": "Tue, Dec 8, 2026",
- "date": "2026-12-08",
+ "updated": "Wed, Dec 9, 2026",
+ "date": "2026-12-09",
  "record": {
-  "W": 68,
-  "L": 38
+  "W": 70,
+  "L": 39
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-08",
@@ -15,15 +15,8 @@
    "matchup": "EDM Oilers at MIN Wild",
    "venue": "Grand Casino Arena",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 1.5,
-    "price": -250
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "L",
+   "detail": "3 SOG (12:45 TOI; EDM 5-1 MIN)"
   },
   {
    "date": "2026-12-08",
@@ -33,15 +26,8 @@
    "matchup": "SEA Kraken at SJS Sharks",
    "venue": "SAP Center at San Jose",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Bally Bet",
-    "line": 1.5,
-    "price": -127
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "W",
+   "detail": "4 SOG (18:19 TOI; SEA 4-5 SJS)"
   },
   {
    "date": "2026-12-08",
@@ -51,15 +37,8 @@
    "matchup": "NSH Predators at CGY Flames",
    "venue": "Scotiabank Saddledome",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Bally Bet",
-    "line": 1.5,
-    "price": 102
-   },
-   "oddsAt": "5:46 PM ET"
+   "result": "W",
+   "detail": "2 SOG (11:53 TOI; NSH 5-6 CGY)"
   },
   {
    "date": "2026-12-07",
