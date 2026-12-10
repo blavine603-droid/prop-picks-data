@@ -1,12 +1,48 @@
 {
- "updated": "Wed, Dec 9, 2026",
- "date": "2026-12-09",
+ "updated": "Thu, Dec 10, 2026",
+ "date": "2026-12-10",
  "record": {
   "W": 70,
   "L": 39
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-10",
+   "player": "Ryan Greene",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-210",
+   "matchup": "CHI Blackhawks at WPG Jets",
+   "venue": "Canada Life Centre",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Bally Bet",
+    "line": 1.5,
+    "price": -200
+   },
+   "oddsAt": "5:48 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Brad Marchand",
+   "prop": "Over 0.5 Points",
+   "odds": "+105",
+   "matchup": "PIT Penguins at FLA Panthers",
+   "venue": "Amerant Bank Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "DraftKings",
+    "line": 0.5,
+    "price": 100
+   },
+   "oddsAt": "5:48 PM ET"
+  },
   {
    "date": "2026-12-08",
    "player": "Mathieu Joseph",

@@ -1,12 +1,117 @@
 {
- "updated": "Tue, Dec 8, 2026",
- "date": "2026-12-08",
+ "updated": "Thu, Dec 10, 2026",
+ "date": "2026-12-10",
  "record": {
   "W": 100,
   "L": 99
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-10",
+   "player": "Kel'el Ware",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-120",
+   "matchup": "TOR Raptors at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 25.5,
+    "price": -106
+   },
+   "oddsAt": "5:48 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Maxime Raynaud",
+   "prop": "Over 6.5 Points",
+   "odds": "-109",
+   "matchup": "MIN Timberwolves at SAC Kings",
+   "venue": "Golden 1 Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -110
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 6.5,
+    "price": 100
+   },
+   "oddsAt": "5:48 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Dennis Schroder",
+   "prop": "Over 4.5 Reb+Ast",
+   "odds": "-110",
+   "matchup": "NY Knicks at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 4.5,
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 4.5,
+    "price": -110
+   },
+   "oddsAt": "5:48 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "James Harden",
+   "prop": "Over 11.5 Reb+Ast",
+   "odds": "+102",
+   "matchup": "CLE Cavaliers at MIA Heat",
+   "venue": "Kaseya Center",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 11.5,
+    "price": -110
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 11.5,
+    "price": 100
+   },
+   "oddsAt": "5:48 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Terrence Shannon",
+   "prop": "Under 23.5 Pts+Reb+Ast",
+   "odds": "-115",
+   "matchup": "MIN Timberwolves at SAC Kings",
+   "venue": "Golden 1 Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 23.5,
+    "price": -130
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 23.5,
+    "price": -110
+   },
+   "oddsAt": "5:48 PM ET"
+  },
   {
    "date": "2026-12-08",
    "player": "Kris Murray",
