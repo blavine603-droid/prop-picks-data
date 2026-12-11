@@ -1,11 +1,11 @@
 {
- "updated": "Thu, Dec 10, 2026",
- "date": "2026-12-10",
+ "updated": "Fri, Dec 11, 2026",
+ "date": "2026-12-11",
  "record": {
   "W": 70,
-  "L": 39
+  "L": 41
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-10",
@@ -15,15 +15,8 @@
    "matchup": "CHI Blackhawks at WPG Jets",
    "venue": "Canada Life Centre",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Bally Bet",
-    "line": 1.5,
-    "price": -200
-   },
-   "oddsAt": "5:48 PM ET"
+   "result": "L",
+   "detail": "2 SOG (16:51 TOI; CHI 2-5 WPG)"
   },
   {
    "date": "2026-12-10",
@@ -33,15 +26,8 @@
    "matchup": "PIT Penguins at FLA Panthers",
    "venue": "Amerant Bank Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "DraftKings",
-    "line": 0.5,
-    "price": 100
-   },
-   "oddsAt": "5:48 PM ET"
+   "result": "L",
+   "detail": "0 pts (15:22 TOI; PIT 0-2 FLA)"
   },
   {
    "date": "2026-12-08",
