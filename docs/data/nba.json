@@ -1,108 +1,74 @@
 {
- "updated": "Fri, Dec 11, 2026",
- "date": "2026-12-11",
+ "updated": "Sat, Dec 12, 2026",
+ "date": "2026-12-12",
  "record": {
-  "W": 102,
-  "L": 101
+  "W": 100,
+  "L": 99
  },
  "noPick": null,
  "picks": [
   {
-   "date": "2026-12-11",
-   "player": "Victor Wembanyama",
-   "prop": "Under 46.5 Pts+Reb+Ast",
-   "odds": "-120",
-   "matchup": "SA Spurs at BOS Celtics",
-   "venue": "Hinkle Fieldhouse",
-   "time": "8:00 PM ET",
+   "date": "2026-12-12",
+   "player": "Jaden McDaniels",
+   "prop": "Over 1.5 Steals",
+   "odds": "+166",
+   "matchup": "MIN Timberwolves at PHX Suns",
+   "venue": "Mortgage Matchup Center",
+   "time": "9:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 45.5,
-    "price": -115
+    "line": 1.5,
+    "price": 150
    },
    "best": {
-    "book": "BetMGM",
-    "line": 46.5,
-    "price": -110
+    "book": "DraftKings",
+    "line": 1.5,
+    "price": 166
    },
-   "oddsAt": "5:34 PM ET"
+   "oddsAt": "5:36 PM ET"
   },
   {
-   "date": "2026-12-11",
-   "player": "Jayson Tatum",
-   "prop": "Under 39.5 Pts+Reb+Ast",
-   "odds": "-108",
-   "matchup": "SA Spurs at BOS Celtics",
-   "venue": "Hinkle Fieldhouse",
-   "time": "8:00 PM ET",
+   "date": "2026-12-12",
+   "player": "Coby White",
+   "prop": "Under 24.5 Pts+Reb",
+   "odds": "-113",
+   "matchup": "CHA Hornets at WSH Wizards",
+   "venue": "Capital One Arena",
+   "time": "7:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 39.5,
+    "line": 24.5,
     "price": -120
    },
    "best": {
-    "book": "BetRivers",
-    "line": 39.5,
-    "price": 107
+    "book": "DraftKings",
+    "line": 24.5,
+    "price": -113
    },
-   "oddsAt": "5:34 PM ET"
+   "oddsAt": "5:36 PM ET"
   },
   {
-   "date": "2026-12-10",
-   "player": "Kel'el Ware",
-   "prop": "Under 25.5 Pts+Reb+Ast",
-   "odds": "-120",
-   "matchup": "TOR Raptors at MIL Bucks",
-   "venue": "Fiserv Forum",
-   "time": "8:00 PM ET",
-   "result": "W",
-   "detail": "20 pts+reb+ast (28 min; MIL 119 TOR 130)"
-  },
-  {
-   "date": "2026-12-10",
-   "player": "Maxime Raynaud",
-   "prop": "Over 6.5 Points",
-   "odds": "-109",
-   "matchup": "MIN Timberwolves at SAC Kings",
-   "venue": "Golden 1 Center",
+   "date": "2026-12-12",
+   "player": "Jalen Johnson",
+   "prop": "Under 21.5 Points",
+   "odds": "-106",
+   "matchup": "ATL Hawks at POR Trail Blazers",
+   "venue": "Moda Center",
    "time": "10:00 PM ET",
-   "result": "W",
-   "detail": "11 points (19 min; SAC 109 MIN 106)"
-  },
-  {
-   "date": "2026-12-10",
-   "player": "Dennis Schroder",
-   "prop": "Over 4.5 Reb+Ast",
-   "odds": "-110",
-   "matchup": "NY Knicks at CHA Hornets",
-   "venue": "Spectrum Center",
-   "time": "7:00 PM ET",
-   "result": "L",
-   "detail": "2 reb+ast (15 min; CHA 103 NY 114)"
-  },
-  {
-   "date": "2026-12-10",
-   "player": "James Harden",
-   "prop": "Over 11.5 Reb+Ast",
-   "odds": "+102",
-   "matchup": "CLE Cavaliers at MIA Heat",
-   "venue": "Kaseya Center",
-   "time": "7:30 PM ET",
-   "result": "L",
-   "detail": "9 reb+ast (26 min; MIA 139 CLE 89)"
-  },
-  {
-   "date": "2026-12-10",
-   "player": "Terrence Shannon",
-   "prop": "Under 23.5 Pts+Reb+Ast",
-   "odds": "-115",
-   "matchup": "MIN Timberwolves at SAC Kings",
-   "venue": "Golden 1 Center",
-   "time": "10:00 PM ET",
-   "result": "V",
-   "detail": "did not play"
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 21.5,
+    "price": -110
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 21.5,
+    "price": -104
+   },
+   "oddsAt": "5:36 PM ET"
   },
   {
    "date": "2026-12-08",

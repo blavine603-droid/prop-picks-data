@@ -1,33 +1,47 @@
 {
- "updated": "Fri, Dec 11, 2026",
- "date": "2026-12-11",
+ "updated": "Sat, Dec 12, 2026",
+ "date": "2026-12-12",
  "record": {
   "W": 70,
-  "L": 41
+  "L": 39
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
   {
-   "date": "2026-12-10",
-   "player": "Ryan Greene",
-   "prop": "Under 1.5 Shots on Goal",
-   "odds": "-210",
-   "matchup": "CHI Blackhawks at WPG Jets",
-   "venue": "Canada Life Centre",
-   "time": "7:00 PM ET",
-   "result": "L",
-   "detail": "2 SOG (16:51 TOI; CHI 2-5 WPG)"
+   "date": "2026-12-12",
+   "player": "Elias Pettersson",
+   "prop": "Under 0.5 Assists",
+   "odds": "-205",
+   "matchup": "VAN Canucks at LAK Kings",
+   "venue": "Crypto.com Arena",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Hard Rock",
+    "line": 0.5,
+    "price": -175
+   },
+   "oddsAt": "5:36 PM ET"
   },
   {
-   "date": "2026-12-10",
-   "player": "Brad Marchand",
-   "prop": "Over 0.5 Points",
-   "odds": "+105",
-   "matchup": "PIT Penguins at FLA Panthers",
-   "venue": "Amerant Bank Arena",
-   "time": "7:00 PM ET",
-   "result": "L",
-   "detail": "0 pts (15:22 TOI; PIT 0-2 FLA)"
+   "date": "2026-12-12",
+   "player": "Alex Ovechkin",
+   "prop": "Over 1.5 Shots on Goal",
+   "odds": "-110",
+   "matchup": "WSH Capitals at COL Avalanche",
+   "venue": "Ball Arena",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "DraftKings",
+    "line": 1.5,
+    "price": -110
+   },
+   "oddsAt": "5:36 PM ET"
   },
   {
    "date": "2026-12-08",
