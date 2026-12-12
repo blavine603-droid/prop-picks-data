@@ -3,7 +3,7 @@
  "date": "2026-12-12",
  "record": {
   "W": 70,
-  "L": 39
+  "L": 41
  },
  "noPick": null,
  "picks": [
@@ -23,7 +23,7 @@
     "line": 0.5,
     "price": -175
    },
-   "oddsAt": "5:36 PM ET"
+   "oddsAt": "5:39 PM ET"
   },
   {
    "date": "2026-12-12",
@@ -41,7 +41,29 @@
     "line": 1.5,
     "price": -110
    },
-   "oddsAt": "5:36 PM ET"
+   "oddsAt": "5:39 PM ET"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Ryan Greene",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-210",
+   "matchup": "CHI Blackhawks at WPG Jets",
+   "venue": "Canada Life Centre",
+   "time": "7:00 PM ET",
+   "result": "L",
+   "detail": "2 SOG (16:51 TOI; CHI 2-5 WPG)"
+  },
+  {
+   "date": "2026-12-10",
+   "player": "Brad Marchand",
+   "prop": "Over 0.5 Points",
+   "odds": "+105",
+   "matchup": "PIT Penguins at FLA Panthers",
+   "venue": "Amerant Bank Arena",
+   "time": "7:00 PM ET",
+   "result": "L",
+   "detail": "0 pts (15:22 TOI; PIT 0-2 FLA)"
   },
   {
    "date": "2026-12-08",
