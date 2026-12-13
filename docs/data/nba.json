@@ -1,12 +1,23 @@
 {
- "updated": "Sat, Dec 12, 2026",
- "date": "2026-12-12",
+ "updated": "Sun, Dec 13, 2026",
+ "date": "2026-12-13",
  "record": {
-  "W": 104,
-  "L": 101
+  "W": 106,
+  "L": 102
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-13",
+   "player": "Maxime Raynaud",
+   "prop": "Over 14.5 Pts+Reb",
+   "odds": "+105",
+   "matchup": "NO Pelicans at SAC Kings",
+   "venue": "Golden 1 Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null
+  },
   {
    "date": "2026-12-12",
    "player": "Jaden McDaniels",
@@ -15,18 +26,8 @@
    "matchup": "MIN Timberwolves at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 1.5,
-    "price": 150
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 1.5,
-    "price": 166
-   },
-   "oddsAt": "5:39 PM ET"
+   "result": "L",
+   "detail": "0 steals (30 min; PHX 119 MIN 131)"
   },
   {
    "date": "2026-12-12",
@@ -36,18 +37,8 @@
    "matchup": "CHA Hornets at WSH Wizards",
    "venue": "Capital One Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 24.5,
-    "price": -120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 24.5,
-    "price": -113
-   },
-   "oddsAt": "5:39 PM ET"
+   "result": "W",
+   "detail": "18 pts+reb (33 min; WSH 90 CHA 96)"
   },
   {
    "date": "2026-12-12",
@@ -57,18 +48,8 @@
    "matchup": "ATL Hawks at POR Trail Blazers",
    "venue": "Moda Center",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 21.5,
-    "price": -110
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 21.5,
-    "price": -104
-   },
-   "oddsAt": "5:39 PM ET"
+   "result": "W",
+   "detail": "3 points (9 min; POR 114 ATL 121)"
   },
   {
    "date": "2026-12-11",

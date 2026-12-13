@@ -1,11 +1,11 @@
 {
- "updated": "Sat, Dec 12, 2026",
- "date": "2026-12-12",
+ "updated": "Sun, Dec 13, 2026",
+ "date": "2026-12-13",
  "record": {
-  "W": 70,
-  "L": 41
+  "W": 71,
+  "L": 42
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-12",
@@ -15,15 +15,8 @@
    "matchup": "VAN Canucks at LAK Kings",
    "venue": "Crypto.com Arena",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Hard Rock",
-    "line": 0.5,
-    "price": -175
-   },
-   "oddsAt": "5:39 PM ET"
+   "result": "W",
+   "detail": "0 ast (24:28 TOI; VAN 3-2 LAK)"
   },
   {
    "date": "2026-12-12",
@@ -33,15 +26,8 @@
    "matchup": "WSH Capitals at COL Avalanche",
    "venue": "Ball Arena",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "DraftKings",
-    "line": 1.5,
-    "price": -110
-   },
-   "oddsAt": "5:39 PM ET"
+   "result": "L",
+   "detail": "1 SOG (10:39 TOI; WSH 2-0 COL)"
   },
   {
    "date": "2026-12-10",
