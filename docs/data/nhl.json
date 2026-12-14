@@ -1,12 +1,30 @@
 {
- "updated": "Sun, Dec 13, 2026",
- "date": "2026-12-13",
+ "updated": "Mon, Dec 14, 2026",
+ "date": "2026-12-14",
  "record": {
   "W": 71,
   "L": 42
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-14",
+   "player": "Elias Pettersson",
+   "prop": "Under 0.5 Assists",
+   "odds": "-145",
+   "matchup": "VAN Canucks at SJS Sharks",
+   "venue": "SAP Center at San Jose",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "DraftKings",
+    "line": 0.5,
+    "price": -145
+   },
+   "oddsAt": "5:38 PM ET"
+  },
   {
    "date": "2026-12-12",
    "player": "Elias Pettersson",
