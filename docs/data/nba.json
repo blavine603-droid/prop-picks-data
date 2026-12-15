@@ -1,12 +1,96 @@
 {
- "updated": "Mon, Dec 14, 2026",
- "date": "2026-12-14",
+ "updated": "Tue, Dec 15, 2026",
+ "date": "2026-12-15",
  "record": {
-  "W": 107,
-  "L": 102
+  "W": 108,
+  "L": 106
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-15",
+   "player": "Sidy Cissoko",
+   "prop": "Under 8.5 Points",
+   "odds": "-125",
+   "matchup": "DEN Nuggets at POR Trail Blazers",
+   "venue": "Moda Center",
+   "time": "11:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": -140
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 8.5,
+    "price": -130
+   },
+   "oddsAt": "5:36 PM ET"
+  },
+  {
+   "date": "2026-12-15",
+   "player": "Cameron Johnson",
+   "prop": "Over 5.5 Reb+Ast",
+   "odds": "+109",
+   "matchup": "DEN Nuggets at POR Trail Blazers",
+   "venue": "Moda Center",
+   "time": "11:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 5.5,
+    "price": 100
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 5.5,
+    "price": 110
+   },
+   "oddsAt": "5:36 PM ET"
+  },
+  {
+   "date": "2026-12-15",
+   "player": "Tobias Harris",
+   "prop": "Over 8.5 Points",
+   "odds": "+100",
+   "matchup": "SA Spurs at CLE Cavaliers",
+   "venue": "Rocket Arena",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": -105
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 8.5,
+    "price": 100
+   },
+   "oddsAt": "5:36 PM ET"
+  },
+  {
+   "date": "2026-12-15",
+   "player": "Donovan Mitchell",
+   "prop": "Over 4.5 Assists",
+   "odds": "-118",
+   "matchup": "SA Spurs at CLE Cavaliers",
+   "venue": "Rocket Arena",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 4.5,
+    "price": -120
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 4.5,
+    "price": -105
+   },
+   "oddsAt": "5:36 PM ET"
+  },
   {
    "date": "2026-12-14",
    "player": "Aaron Wiggins",
@@ -15,18 +99,8 @@
    "matchup": "ATL Hawks at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 23.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 23.5,
-    "price": -114
-   },
-   "oddsAt": "5:38 PM ET"
+   "result": "W",
+   "detail": "21 pts+reb+ast (28 min; PHX 124 ATL 106)"
   },
   {
    "date": "2026-12-14",
@@ -36,18 +110,8 @@
    "matchup": "NO Pelicans at LAL Lakers",
    "venue": "crypto.com Arena",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 3.5,
-    "price": 100
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 3.5,
-    "price": 109
-   },
-   "oddsAt": "5:38 PM ET"
+   "result": "L",
+   "detail": "3 rebounds (23 min; LAL 111 NO 103)"
   },
   {
    "date": "2026-12-14",
@@ -57,18 +121,8 @@
    "matchup": "NY Knicks at HOU Rockets",
    "venue": "Toyota Center (Houston)",
    "time": "8:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 13.5,
-    "price": -130
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 13.5,
-    "price": -115
-   },
-   "oddsAt": "5:38 PM ET"
+   "result": "L",
+   "detail": "14 pts+reb (33 min; HOU 107 NY 113)"
   },
   {
    "date": "2026-12-14",
@@ -78,18 +132,8 @@
    "matchup": "MIN Timberwolves at UTAH Jazz",
    "venue": "Delta Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 24.5,
-    "price": -125
-   },
-   "best": {
-    "book": "Bally Bet",
-    "line": 24.5,
-    "price": -115
-   },
-   "oddsAt": "5:38 PM ET"
+   "result": "L",
+   "detail": "24 pts+reb+ast (36 min; UTAH 115 MIN 119)"
   },
   {
    "date": "2026-12-14",
@@ -99,18 +143,8 @@
    "matchup": "MIA Heat at CHI Bulls",
    "venue": "United Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 16.5,
-    "price": -115
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 16.5,
-    "price": -105
-   },
-   "oddsAt": "5:38 PM ET"
+   "result": "L",
+   "detail": "12 pts+reb+ast (28 min; CHI 120 MIA 125)"
   },
   {
    "date": "2026-12-13",
