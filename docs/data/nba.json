@@ -16,17 +16,7 @@
    "venue": "Scotiabank Arena",
    "time": "7:30 PM ET",
    "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 39.5,
-    "price": -120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 39.5,
-    "price": -118
-   },
-   "oddsAt": "5:38 PM ET"
+   "detail": null
   },
   {
    "date": "2026-12-16",
@@ -37,17 +27,7 @@
    "venue": "FedExForum",
    "time": "8:00 PM ET",
    "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 24.5,
-    "price": -115
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 24.5,
-    "price": -105
-   },
-   "oddsAt": "5:38 PM ET"
+   "detail": null
   },
   {
    "date": "2026-12-16",
@@ -58,17 +38,7 @@
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
    "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 2.5,
-    "price": -105
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 2.5,
-    "price": 104
-   },
-   "oddsAt": "5:38 PM ET"
+   "detail": null
   },
   {
    "date": "2026-12-16",
@@ -79,17 +49,7 @@
    "venue": "Kia Center",
    "time": "7:00 PM ET",
    "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 24.5,
-    "price": -120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 24.5,
-    "price": -104
-   },
-   "oddsAt": "5:38 PM ET"
+   "detail": null
   },
   {
    "date": "2026-12-16",
@@ -100,17 +60,7 @@
    "venue": "FedExForum",
    "time": "8:00 PM ET",
    "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 6.5,
-    "price": -135
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 6.5,
-    "price": -121
-   },
-   "oddsAt": "5:38 PM ET"
+   "detail": null
   },
   {
    "date": "2026-12-15",
