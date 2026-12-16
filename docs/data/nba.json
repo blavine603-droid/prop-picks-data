@@ -1,12 +1,117 @@
 {
- "updated": "Tue, Dec 15, 2026",
- "date": "2026-12-15",
+ "updated": "Wed, Dec 16, 2026",
+ "date": "2026-12-16",
  "record": {
-  "W": 108,
-  "L": 106
+  "W": 110,
+  "L": 108
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-16",
+   "player": "Scottie Barnes",
+   "prop": "Under 39.5 Pts+Reb+Ast",
+   "odds": "-124",
+   "matchup": "SA Spurs at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 39.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 39.5,
+    "price": -118
+   },
+   "oddsAt": "5:38 PM ET"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Cam Spencer",
+   "prop": "Under 24.5 Pts+Ast",
+   "odds": "-105",
+   "matchup": "MIA Heat at MEM Grizzlies",
+   "venue": "FedExForum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 24.5,
+    "price": -115
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 24.5,
+    "price": -105
+   },
+   "oddsAt": "5:38 PM ET"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Dennis Schroder",
+   "prop": "Over 2.5 Assists",
+   "odds": "-104",
+   "matchup": "LAC Clippers at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 2.5,
+    "price": -105
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 2.5,
+    "price": 104
+   },
+   "oddsAt": "5:38 PM ET"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Jalen Suggs",
+   "prop": "Under 24.5 Pts+Reb+Ast",
+   "odds": "-117",
+   "matchup": "CLE Cavaliers at ORL Magic",
+   "venue": "Kia Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 24.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 24.5,
+    "price": -104
+   },
+   "oddsAt": "5:38 PM ET"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Andrew Wiggins",
+   "prop": "Over 6.5 Points",
+   "odds": "-125",
+   "matchup": "MIA Heat at MEM Grizzlies",
+   "venue": "FedExForum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -135
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 6.5,
+    "price": -121
+   },
+   "oddsAt": "5:38 PM ET"
+  },
   {
    "date": "2026-12-15",
    "player": "Sidy Cissoko",
@@ -15,18 +120,8 @@
    "matchup": "DEN Nuggets at POR Trail Blazers",
    "venue": "Moda Center",
    "time": "11:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 8.5,
-    "price": -140
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 8.5,
-    "price": -130
-   },
-   "oddsAt": "5:36 PM ET"
+   "result": "L",
+   "detail": "9 points (24 min; POR 111 DEN 120)"
   },
   {
    "date": "2026-12-15",
@@ -36,18 +131,8 @@
    "matchup": "DEN Nuggets at POR Trail Blazers",
    "venue": "Moda Center",
    "time": "11:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 5.5,
-    "price": 100
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 5.5,
-    "price": 110
-   },
-   "oddsAt": "5:36 PM ET"
+   "result": "L",
+   "detail": "5 reb+ast (26 min; POR 111 DEN 120)"
   },
   {
    "date": "2026-12-15",
@@ -57,18 +142,8 @@
    "matchup": "SA Spurs at CLE Cavaliers",
    "venue": "Rocket Arena",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 8.5,
-    "price": -105
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 8.5,
-    "price": 100
-   },
-   "oddsAt": "5:36 PM ET"
+   "result": "W",
+   "detail": "11 points (22 min; CLE 113 SA 117)"
   },
   {
    "date": "2026-12-15",
@@ -78,18 +153,8 @@
    "matchup": "SA Spurs at CLE Cavaliers",
    "venue": "Rocket Arena",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 4.5,
-    "price": -120
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 4.5,
-    "price": -105
-   },
-   "oddsAt": "5:36 PM ET"
+   "result": "W",
+   "detail": "7 assists (36 min; CLE 113 SA 117)"
   },
   {
    "date": "2026-12-14",
