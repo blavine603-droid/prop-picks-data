@@ -1,12 +1,117 @@
 {
- "updated": "Thu, Dec 17, 2026",
- "date": "2026-12-17",
+ "updated": "Fri, Dec 18, 2026",
+ "date": "2026-12-18",
  "record": {
   "W": 112,
-  "L": 111
+  "L": 116
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-18",
+   "player": "Maxime Raynaud",
+   "prop": "Over 8.5 Points",
+   "odds": "-120",
+   "matchup": "SAC Kings at NO Pelicans",
+   "venue": "Smoothie King Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": -125
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 8.5,
+    "price": -120
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Naz Reid",
+   "prop": "Under 28.5 Pts+Reb+Ast",
+   "odds": "-113",
+   "matchup": "OKC Thunder at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 28.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 28.5,
+    "price": -113
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Kel'el Ware",
+   "prop": "Under 26.5 Pts+Reb+Ast",
+   "odds": "-107",
+   "matchup": "PHX Suns at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 26.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 26.5,
+    "price": -107
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Cedric Coward",
+   "prop": "Under 32.5 Pts+Reb+Ast",
+   "odds": "-122",
+   "matchup": "HOU Rockets at MEM Grizzlies",
+   "venue": "FedExForum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 32.5,
+    "price": -130
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 32.5,
+    "price": -117
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Anthony Black",
+   "prop": "Under 24.5 Pts+Reb+Ast",
+   "odds": "-105",
+   "matchup": "ORL Magic at BKN Nets",
+   "venue": "Barclays Center",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 24.5,
+    "price": -110
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 24.5,
+    "price": 100
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-17",
    "player": "Joel Embiid",
@@ -15,18 +120,8 @@
    "matchup": "DAL Mavericks at PHI 76ers",
    "venue": "Xfinity Mobile Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 4.5,
-    "price": 120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 4.5,
-    "price": 134
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "1 assists (31 min; PHI 111 DAL 108)"
   },
   {
    "date": "2026-12-17",
@@ -36,18 +131,8 @@
    "matchup": "ATL Hawks at DEN Nuggets",
    "venue": "Ball Arena",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 12.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 12.5,
-    "price": -103
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "15 pts+ast (33 min; DEN 115 ATL 122)"
   },
   {
    "date": "2026-12-17",
@@ -57,18 +142,8 @@
    "matchup": "DAL Mavericks at PHI 76ers",
    "venue": "Xfinity Mobile Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 7.5,
-    "price": -105
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 7.5,
-    "price": 110
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "13 assists (39 min; PHI 111 DAL 108)"
   },
   {
    "date": "2026-12-17",
@@ -78,18 +153,8 @@
    "matchup": "POR Trail Blazers at IND Pacers",
    "venue": "Gainbridge Fieldhouse",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 0.5,
-    "price": -185
-   },
-   "best": {
-    "book": "Fliff",
-    "line": 0.5,
-    "price": -185
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "1 steals (28 min; IND 100 POR 108)"
   },
   {
    "date": "2026-12-17",
@@ -99,18 +164,8 @@
    "matchup": "POR Trail Blazers at IND Pacers",
    "venue": "Gainbridge Fieldhouse",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 7.5,
-    "price": -135
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 7.5,
-    "price": -122
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "8 points (27 min; IND 100 POR 108)"
   },
   {
    "date": "2026-12-16",
