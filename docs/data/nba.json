@@ -1,12 +1,111 @@
 {
- "updated": "Fri, Dec 18, 2026",
- "date": "2026-12-18",
+ "updated": "Sat, Dec 19, 2026",
+ "date": "2026-12-19",
  "record": {
-  "W": 112,
-  "L": 116
+  "W": 115,
+  "L": 118
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-19",
+   "player": "Kevin Porter",
+   "prop": "Over 6.5 Reb+Ast",
+   "odds": "+110",
+   "matchup": "ORL Magic at ATL Hawks",
+   "venue": "State Farm Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": 100
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 6.5,
+    "price": 115
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2026-12-19",
+   "player": "Deni Avdija",
+   "prop": "Under 31.5 Pts+Reb",
+   "odds": "-113",
+   "matchup": "POR Trail Blazers at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "6:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 31.5,
+    "price": -105
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2026-12-19",
+   "player": "Quentin Grimes",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-108",
+   "matchup": "LAL Lakers at DEN Nuggets",
+   "venue": "Ball Arena",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 25.5,
+    "price": -108
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2026-12-19",
+   "player": "Dyson Daniels",
+   "prop": "Under 6.5 Assists",
+   "odds": "+106",
+   "matchup": "ORL Magic at ATL Hawks",
+   "venue": "State Farm Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -110
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 6.5,
+    "price": 110
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2026-12-19",
+   "player": "Cooper Flagg",
+   "prop": "Under 46.5 Pts+Reb+Ast",
+   "odds": "-120",
+   "matchup": "CHI Bulls at DAL Mavericks",
+   "venue": "American Airlines Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 46.5,
+    "price": -115
+   },
+   "oddsAt": "5:34 PM ET"
+  },
   {
    "date": "2026-12-18",
    "player": "Maxime Raynaud",
@@ -15,18 +114,8 @@
    "matchup": "SAC Kings at NO Pelicans",
    "venue": "Smoothie King Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 8.5,
-    "price": -125
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 8.5,
-    "price": -120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "6 points (11 min; NO 112 SAC 123)"
   },
   {
    "date": "2026-12-18",
@@ -36,18 +125,8 @@
    "matchup": "OKC Thunder at CHA Hornets",
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 28.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 28.5,
-    "price": -113
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "28 pts+reb+ast (36 min; CHA 121 OKC 109)"
   },
   {
    "date": "2026-12-18",
@@ -57,18 +136,8 @@
    "matchup": "PHX Suns at MIL Bucks",
    "venue": "Fiserv Forum",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 26.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 26.5,
-    "price": -107
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "36 pts+reb+ast (36 min; MIL 113 PHX 119)"
   },
   {
    "date": "2026-12-18",
@@ -78,18 +147,8 @@
    "matchup": "HOU Rockets at MEM Grizzlies",
    "venue": "FedExForum",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 32.5,
-    "price": -130
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 32.5,
-    "price": -117
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "16 pts+reb+ast (24 min; MEM 104 HOU 131)"
   },
   {
    "date": "2026-12-18",
@@ -99,18 +158,8 @@
    "matchup": "ORL Magic at BKN Nets",
    "venue": "Barclays Center",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 24.5,
-    "price": -110
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 24.5,
-    "price": 100
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "19 pts+reb+ast (33 min; BKN 97 ORL 101)"
   },
   {
    "date": "2026-12-17",
