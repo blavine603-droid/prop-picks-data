@@ -1,12 +1,117 @@
 {
- "updated": "Sun, Dec 20, 2026",
- "date": "2026-12-20",
+ "updated": "Mon, Dec 21, 2026",
+ "date": "2026-12-21",
  "record": {
   "W": 116,
   "L": 121
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-21",
+   "player": "Keon Ellis",
+   "prop": "Under 9.5 Pts+Reb",
+   "odds": "-102",
+   "matchup": "POR Trail Blazers at BKN Nets",
+   "venue": "Barclays Center",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 9.5,
+    "price": -110
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 9.5,
+    "price": -102
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Carter Bryant",
+   "prop": "Under 13.5 Pts+Reb",
+   "odds": "-115",
+   "matchup": "MIL Bucks at SA Spurs",
+   "venue": "Frost Bank Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 13.5,
+    "price": -125
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 13.5,
+    "price": -120
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Zion Williamson",
+   "prop": "Over 5.5 Rebounds",
+   "odds": "-102",
+   "matchup": "MEM Grizzlies at NO Pelicans",
+   "venue": "Smoothie King Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 5.5,
+    "price": -105
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 5.5,
+    "price": 105
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Coby White",
+   "prop": "Under 20.5 Points",
+   "odds": "-112",
+   "matchup": "PHI 76ers at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 20.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 20.5,
+    "price": -108
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Kel'el Ware",
+   "prop": "Under 25.5 Pts+Reb",
+   "odds": "-113",
+   "matchup": "MIL Bucks at SA Spurs",
+   "venue": "Frost Bank Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 25.5,
+    "price": -113
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-19",
    "player": "Kevin Porter",
