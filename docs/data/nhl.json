@@ -1,12 +1,59 @@
 {
- "updated": "Wed, Dec 16, 2026",
- "date": "2026-12-16",
+ "updated": "Tue, Dec 22, 2026",
+ "date": "2026-12-22",
  "record": {
   "W": 74,
   "L": 42
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-22",
+   "player": "Nils Lundkvist",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-175",
+   "matchup": "CGY Flames at DAL Stars",
+   "venue": "American Airlines Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Nikita Kucherov",
+   "prop": "Over 1.5 Points",
+   "odds": "+120",
+   "matchup": "STL Blues at TBL Lightning",
+   "venue": "Benchmark International Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "Hard Rock",
+    "line": 1.5,
+    "price": 120
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Adam Pelech",
+   "prop": "Under 0.5 Points",
+   "odds": "-360",
+   "matchup": "BOS Bruins at NYI Islanders",
+   "venue": "UBS Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "DraftKings",
+    "line": 0.5,
+    "price": -360
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-15",
    "player": "Gage Goncalves",

@@ -1,12 +1,117 @@
 {
- "updated": "Mon, Dec 21, 2026",
- "date": "2026-12-21",
+ "updated": "Tue, Dec 22, 2026",
+ "date": "2026-12-22",
  "record": {
-  "W": 116,
-  "L": 121
+  "W": 118,
+  "L": 124
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-22",
+   "player": "Ausar Thompson",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-104",
+   "matchup": "DET Pistons at OKC Thunder",
+   "venue": "Paycom Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 25.5,
+    "price": -108
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Collin Murray-Boyles",
+   "prop": "Under 23.5 Pts+Reb+Ast",
+   "odds": "-108",
+   "matchup": "TOR Raptors at WSH Wizards",
+   "venue": "Capital One Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 23.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 23.5,
+    "price": -108
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Caleb Martin",
+   "prop": "Under 14.5 Pts+Reb+Ast",
+   "odds": "-107",
+   "matchup": "DAL Mavericks at GS Warriors",
+   "venue": "Chase Center",
+   "time": "10:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 14.5,
+    "price": -115
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 14.5,
+    "price": -105
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Bilal Coulibaly",
+   "prop": "Over 8.5 Pts+Reb",
+   "odds": "-107",
+   "matchup": "TOR Raptors at WSH Wizards",
+   "venue": "Capital One Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": -115
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 8.5,
+    "price": -104
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Jared McCain",
+   "prop": "Under 20.5 Pts+Reb+Ast",
+   "odds": "-112",
+   "matchup": "DET Pistons at OKC Thunder",
+   "venue": "Paycom Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 20.5,
+    "price": -115
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 20.5,
+    "price": -105
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-21",
    "player": "Keon Ellis",
@@ -15,18 +120,8 @@
    "matchup": "POR Trail Blazers at BKN Nets",
    "venue": "Barclays Center",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 9.5,
-    "price": -110
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 9.5,
-    "price": -102
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "15 pts+reb (22 min; BKN 112 POR 95)"
   },
   {
    "date": "2026-12-21",
@@ -36,18 +131,8 @@
    "matchup": "MIL Bucks at SA Spurs",
    "venue": "Frost Bank Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 13.5,
-    "price": -125
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 13.5,
-    "price": -120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "27 pts+reb (27 min; SA 118 MIL 103)"
   },
   {
    "date": "2026-12-21",
@@ -57,18 +142,8 @@
    "matchup": "MEM Grizzlies at NO Pelicans",
    "venue": "Smoothie King Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 5.5,
-    "price": -105
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 5.5,
-    "price": 105
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "3 rebounds (29 min; NO 90 MEM 102)"
   },
   {
    "date": "2026-12-21",
@@ -78,18 +153,8 @@
    "matchup": "PHI 76ers at CHA Hornets",
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 20.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 20.5,
-    "price": -108
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "18 points (25 min; CHA 107 PHI 96)"
   },
   {
    "date": "2026-12-21",
@@ -99,18 +164,8 @@
    "matchup": "MIL Bucks at SA Spurs",
    "venue": "Frost Bank Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 25.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 25.5,
-    "price": -113
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "22 pts+reb (25 min; SA 118 MIL 103)"
   },
   {
    "date": "2026-12-19",
