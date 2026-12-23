@@ -2,8 +2,8 @@
  "updated": "Tue, Dec 22, 2026",
  "date": "2026-12-22",
  "record": {
-  "W": 74,
-  "L": 42
+  "W": 76,
+  "L": 43
  },
  "noPick": null,
  "picks": [
@@ -15,8 +15,8 @@
    "matchup": "CGY Flames at DAL Stars",
    "venue": "American Airlines Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null
+   "result": "W",
+   "detail": "1 SOG (19:01 TOI; CGY 2-5 DAL)"
   },
   {
    "date": "2026-12-22",
@@ -26,15 +26,8 @@
    "matchup": "STL Blues at TBL Lightning",
    "venue": "Benchmark International Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "Hard Rock",
-    "line": 1.5,
-    "price": 120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "1 pts (24:37 TOI; STL 2-1 TBL)"
   },
   {
    "date": "2026-12-22",
@@ -44,15 +37,8 @@
    "matchup": "BOS Bruins at NYI Islanders",
    "venue": "UBS Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "DraftKings",
-    "line": 0.5,
-    "price": -360
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "0 pts (20:28 TOI; BOS 2-5 NYI)"
   },
   {
    "date": "2026-12-15",
