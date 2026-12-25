@@ -9,72 +9,30 @@
  "picks": [
   {
    "date": "2026-12-25",
-   "player": "LaMelo Ball",
-   "prop": "Under 34.5 Pts+Reb+Ast",
-   "odds": "-110",
-   "matchup": "OKC Thunder at MIN Timberwolves",
-   "venue": "Target Center",
-   "time": "8:00 PM ET",
+   "player": "Cameron Johnson",
+   "prop": "Under 16.5 Pts+Reb",
+   "odds": "-104",
+   "matchup": "DEN Nuggets at GS Warriors",
+   "venue": "Chase Center",
+   "time": "10:30 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 34.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 34.5,
+    "line": 16.5,
     "price": -110
    },
-   "oddsAt": "11:58 AM ET"
-  },
-  {
-   "date": "2026-12-25",
-   "player": "Dylan Harper",
-   "prop": "Under 28.5 Pts+Reb+Ast",
-   "odds": "-114",
-   "matchup": "SA Spurs at NY Knicks",
-   "venue": "Madison Square Garden",
-   "time": "12:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 28.5,
-    "price": -125
-   },
    "best": {
-    "book": "FanDuel",
-    "line": 28.5,
-    "price": -114
+    "book": "ESPN BET",
+    "line": 16.5,
+    "price": -105
    },
-   "oddsAt": "11:58 AM ET"
-  },
-  {
-   "date": "2026-12-25",
-   "player": "Jaylen Brown",
-   "prop": "Over 3.5 Assists",
-   "odds": "+117",
-   "matchup": "PHI 76ers at LAL Lakers",
-   "venue": "crypto.com Arena",
-   "time": "5:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 3.5,
-    "price": 110
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 3.5,
-    "price": 120
-   },
-   "oddsAt": "11:58 AM ET"
+   "oddsAt": "5:34 PM ET"
   },
   {
    "date": "2026-12-25",
    "player": "Shai Gilgeous-Alexander",
    "prop": "Over 9.5 Reb+Ast",
-   "odds": "+105",
+   "odds": "+106",
    "matchup": "OKC Thunder at MIN Timberwolves",
    "venue": "Target Center",
    "time": "8:00 PM ET",
@@ -82,35 +40,35 @@
    "detail": null,
    "fliff": {
     "line": 9.5,
-    "price": 100
+    "price": -105
    },
    "best": {
     "book": "DraftKings",
     "line": 9.5,
-    "price": 105
+    "price": 106
    },
-   "oddsAt": "11:58 AM ET"
+   "oddsAt": "5:34 PM ET"
   },
   {
    "date": "2026-12-25",
-   "player": "Bam Adebayo",
-   "prop": "Under 12.5 Reb+Ast",
-   "odds": "-112",
-   "matchup": "MIA Heat at BOS Celtics",
-   "venue": "TD Garden",
-   "time": "2:30 PM ET",
+   "player": "Gui Santos",
+   "prop": "Over 2.5 Assists",
+   "odds": "+101",
+   "matchup": "DEN Nuggets at GS Warriors",
+   "venue": "Chase Center",
+   "time": "10:30 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 12.5,
-    "price": -130
+    "line": 2.5,
+    "price": 100
    },
    "best": {
-    "book": "DraftKings",
-    "line": 12.5,
-    "price": -116
+    "book": "BetMGM",
+    "line": 2.5,
+    "price": 120
    },
-   "oddsAt": "11:58 AM ET"
+   "oddsAt": "5:34 PM ET"
   },
   {
    "date": "2026-12-23",
