@@ -1,12 +1,33 @@
 {
- "updated": "Fri, Dec 25, 2026",
- "date": "2026-12-25",
+ "updated": "Sat, Dec 26, 2026",
+ "date": "2026-12-26",
  "record": {
-  "W": 120,
-  "L": 132
+  "W": 122,
+  "L": 133
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-26",
+   "player": "Cooper Flagg",
+   "prop": "Under 38.5 Pts+Ast",
+   "odds": "-108",
+   "matchup": "PHX Suns at DAL Mavericks",
+   "venue": "American Airlines Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 38.5,
+    "price": -115
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 38.5,
+    "price": -110
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-25",
    "player": "Cameron Johnson",
@@ -15,18 +36,8 @@
    "matchup": "DEN Nuggets at GS Warriors",
    "venue": "Chase Center",
    "time": "10:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 16.5,
-    "price": -110
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 16.5,
-    "price": -105
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "L",
+   "detail": "20 pts+reb (32 min; GS 108 DEN 116)"
   },
   {
    "date": "2026-12-25",
@@ -36,18 +47,8 @@
    "matchup": "OKC Thunder at MIN Timberwolves",
    "venue": "Target Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 9.5,
-    "price": -105
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 9.5,
-    "price": 106
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "W",
+   "detail": "11 reb+ast (38 min; MIN 107 OKC 114)"
   },
   {
    "date": "2026-12-25",
@@ -57,18 +58,8 @@
    "matchup": "DEN Nuggets at GS Warriors",
    "venue": "Chase Center",
    "time": "10:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 2.5,
-    "price": 100
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 2.5,
-    "price": 120
-   },
-   "oddsAt": "5:34 PM ET"
+   "result": "W",
+   "detail": "3 assists (30 min; GS 108 DEN 116)"
   },
   {
    "date": "2026-12-23",
