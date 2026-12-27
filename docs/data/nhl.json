@@ -1,12 +1,33 @@
 {
- "updated": "Sat, Dec 26, 2026",
- "date": "2026-12-26",
+ "updated": "Sun, Dec 27, 2026",
+ "date": "2026-12-27",
  "record": {
   "W": 76,
   "L": 43
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-27",
+   "player": "Artturi Lehkonen",
+   "prop": "Over 0.5 Points",
+   "odds": "-120",
+   "matchup": "COL Avalanche at ANA Ducks",
+   "venue": "Honda Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 0.5,
+    "price": -130
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 0.5,
+    "price": -120
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-22",
    "player": "Nils Lundkvist",
