@@ -1,12 +1,117 @@
 {
- "updated": "Sun, Dec 27, 2026",
- "date": "2026-12-27",
+ "updated": "Mon, Dec 28, 2026",
+ "date": "2026-12-28",
  "record": {
-  "W": 122,
+  "W": 125,
   "L": 134
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-28",
+   "player": "Miles Bridges",
+   "prop": "Under 26.5 Pts+Reb+Ast",
+   "odds": "-126",
+   "matchup": "GS Warriors at PHX Suns",
+   "venue": "Mortgage Matchup Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 26.5,
+    "price": -130
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 26.5,
+    "price": -120
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-28",
+   "player": "RJ Barrett",
+   "prop": "Under 26.5 Pts+Ast",
+   "odds": "-110",
+   "matchup": "NO Pelicans at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 26.5,
+    "price": -115
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 26.5,
+    "price": -104
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-28",
+   "player": "Saddiq Bey",
+   "prop": "Over 3.5 Rebounds",
+   "odds": "+107",
+   "matchup": "NO Pelicans at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 3.5,
+    "price": -105
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 3.5,
+    "price": 110
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-28",
+   "player": "Neemias Queta",
+   "prop": "Under 13.5 Pts+Ast",
+   "odds": "-108",
+   "matchup": "CLE Cavaliers at BOS Celtics",
+   "venue": "TD Garden",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 13.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 13.5,
+    "price": -112
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-28",
+   "player": "Ayo Dosunmu",
+   "prop": "Over 27.5 Pts+Reb+Ast",
+   "odds": "-110",
+   "matchup": "MIN Timberwolves at DEN Nuggets",
+   "venue": "Ball Arena",
+   "time": "10:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 27.5,
+    "price": -115
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 27.5,
+    "price": -104
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-27",
    "player": "Ryan Kalkbrenner",
@@ -15,18 +120,8 @@
    "matchup": "CHA Hornets at MIA Heat",
    "venue": "Kaseya Center",
    "time": "6:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 9.5,
-    "price": -115
-   },
-   "best": {
-    "book": "Fliff",
-    "line": 9.5,
-    "price": -115
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "5 reb+ast (28 min; MIA 123 CHA 129)"
   },
   {
    "date": "2026-12-27",
@@ -36,18 +131,8 @@
    "matchup": "PHI 76ers at LAC Clippers",
    "venue": "Intuit Dome",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 17.5,
-    "price": -110
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 17.5,
-    "price": -102
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "32 pts+reb+ast (35 min; LAC 117 PHI 119)"
   },
   {
    "date": "2026-12-27",
@@ -57,18 +142,8 @@
    "matchup": "MEM Grizzlies at LAL Lakers",
    "venue": "crypto.com Arena",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 27.5,
-    "price": -130
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 27.5,
-    "price": -118
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "22 pts+reb+ast (35 min; LAL 110 MEM 98)"
   },
   {
    "date": "2026-12-26",

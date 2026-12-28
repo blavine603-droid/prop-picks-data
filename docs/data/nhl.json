@@ -1,11 +1,11 @@
 {
- "updated": "Sun, Dec 27, 2026",
- "date": "2026-12-27",
+ "updated": "Mon, Dec 28, 2026",
+ "date": "2026-12-28",
  "record": {
   "W": 76,
-  "L": 43
+  "L": 44
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-27",
@@ -15,18 +15,8 @@
    "matchup": "COL Avalanche at ANA Ducks",
    "venue": "Honda Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 0.5,
-    "price": -130
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 0.5,
-    "price": -120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "0 pts (20:06 TOI; COL 3-4 ANA)"
   },
   {
    "date": "2026-12-22",
