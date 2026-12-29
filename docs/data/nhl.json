@@ -1,12 +1,69 @@
 {
- "updated": "Mon, Dec 28, 2026",
- "date": "2026-12-28",
+ "updated": "Tue, Dec 29, 2026",
+ "date": "2026-12-29",
  "record": {
   "W": 76,
   "L": 44
  },
- "noPick": "",
+ "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-29",
+   "player": "Joel Kiviranta",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-185",
+   "matchup": "DAL Stars at OTT Senators",
+   "venue": "Canadian Tire Centre",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 1.5,
+    "price": -185
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 1.5,
+    "price": -185
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Jack Drury",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-190",
+   "matchup": "NSH Predators at TBL Lightning",
+   "venue": "Benchmark International Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 1.5,
+    "price": -190
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Andre Burakovsky",
+   "prop": "Under 1.5 Shots on Goal",
+   "odds": "-220",
+   "matchup": "DAL Stars at OTT Senators",
+   "venue": "Canadian Tire Centre",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": null,
+   "best": {
+    "book": "BetMGM",
+    "line": 1.5,
+    "price": -220
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-27",
    "player": "Artturi Lehkonen",

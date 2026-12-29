@@ -1,12 +1,117 @@
 {
- "updated": "Mon, Dec 28, 2026",
- "date": "2026-12-28",
+ "updated": "Tue, Dec 29, 2026",
+ "date": "2026-12-29",
  "record": {
-  "W": 125,
-  "L": 134
+  "W": 126,
+  "L": 138
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-29",
+   "player": "Kel'el Ware",
+   "prop": "Under 27.5 Pts+Reb+Ast",
+   "odds": "-111",
+   "matchup": "MIL Bucks at OKC Thunder",
+   "venue": "Paycom Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 27.5,
+    "price": -120
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 27.5,
+    "price": -110
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Maxime Raynaud",
+   "prop": "Over 6.5 Points",
+   "odds": "-127",
+   "matchup": "PHI 76ers at SAC Kings",
+   "venue": "Golden 1 Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -125
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 6.5,
+    "price": -108
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Dennis Schroder",
+   "prop": "Under 7.5 Reb+Ast",
+   "odds": "+106",
+   "matchup": "ORL Magic at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 7.5,
+    "price": -105
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 7.5,
+    "price": 106
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Naji Marshall",
+   "prop": "Over 2.5 Rebounds",
+   "odds": "+139",
+   "matchup": "MIA Heat at DAL Mavericks",
+   "venue": "American Airlines Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 2.5,
+    "price": 125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 2.5,
+    "price": 139
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Anthony Black",
+   "prop": "Under 8.5 Reb+Ast",
+   "odds": "+104",
+   "matchup": "ORL Magic at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": 100
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 8.5,
+    "price": 105
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-28",
    "player": "Miles Bridges",
@@ -15,18 +120,8 @@
    "matchup": "GS Warriors at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 26.5,
-    "price": -130
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 26.5,
-    "price": -120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "31 pts+reb+ast (35 min; PHX 110 GS 107)"
   },
   {
    "date": "2026-12-28",
@@ -36,18 +131,8 @@
    "matchup": "NO Pelicans at TOR Raptors",
    "venue": "Scotiabank Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 26.5,
-    "price": -115
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 26.5,
-    "price": -104
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "32 pts+ast (36 min; TOR 108 NO 95)"
   },
   {
    "date": "2026-12-28",
@@ -57,18 +142,8 @@
    "matchup": "NO Pelicans at TOR Raptors",
    "venue": "Scotiabank Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 3.5,
-    "price": -105
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 3.5,
-    "price": 110
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "3 rebounds (23 min; TOR 108 NO 95)"
   },
   {
    "date": "2026-12-28",
@@ -78,18 +153,8 @@
    "matchup": "CLE Cavaliers at BOS Celtics",
    "venue": "TD Garden",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 13.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 13.5,
-    "price": -112
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "17 pts+ast (23 min; BOS 134 CLE 120)"
   },
   {
    "date": "2026-12-28",
@@ -99,18 +164,8 @@
    "matchup": "MIN Timberwolves at DEN Nuggets",
    "venue": "Ball Arena",
    "time": "10:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 27.5,
-    "price": -115
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 27.5,
-    "price": -104
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "29 pts+reb+ast (33 min; DEN 101 MIN 113)"
   },
   {
    "date": "2026-12-27",
