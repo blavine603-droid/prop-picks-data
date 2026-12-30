@@ -1,11 +1,11 @@
 {
- "updated": "Tue, Dec 29, 2026",
- "date": "2026-12-29",
+ "updated": "Wed, Dec 30, 2026",
+ "date": "2026-12-30",
  "record": {
-  "W": 76,
-  "L": 44
+  "W": 78,
+  "L": 45
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-29",
@@ -15,18 +15,8 @@
    "matchup": "DAL Stars at OTT Senators",
    "venue": "Canadian Tire Centre",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 1.5,
-    "price": -185
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 1.5,
-    "price": -185
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "0 SOG (16:05 TOI; DAL 2-5 OTT)"
   },
   {
    "date": "2026-12-29",
@@ -36,15 +26,8 @@
    "matchup": "NSH Predators at TBL Lightning",
    "venue": "Benchmark International Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 1.5,
-    "price": -190
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "0 SOG (15:00 TOI; NSH 5-4 TBL)"
   },
   {
    "date": "2026-12-29",
@@ -54,15 +37,8 @@
    "matchup": "DAL Stars at OTT Senators",
    "venue": "Canadian Tire Centre",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": null,
-   "best": {
-    "book": "BetMGM",
-    "line": 1.5,
-    "price": -220
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "3 SOG (13:00 TOI; DAL 2-5 OTT)"
   },
   {
    "date": "2026-12-27",

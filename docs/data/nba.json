@@ -1,12 +1,117 @@
 {
- "updated": "Tue, Dec 29, 2026",
- "date": "2026-12-29",
+ "updated": "Wed, Dec 30, 2026",
+ "date": "2026-12-30",
  "record": {
-  "W": 126,
-  "L": 138
+  "W": 128,
+  "L": 141
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-30",
+   "player": "Collin Murray-Boyles",
+   "prop": "Under 15.5 Points",
+   "odds": "-107",
+   "matchup": "WSH Wizards at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 15.5,
+    "price": -125
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 15.5,
+    "price": -111
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-30",
+   "player": "Svi Mykhailiuk",
+   "prop": "Under 12.5 Pts+Reb+Ast",
+   "odds": "-105",
+   "matchup": "NY Knicks at UTAH Jazz",
+   "venue": "Delta Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 12.5,
+    "price": -125
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 12.5,
+    "price": -105
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-30",
+   "player": "Ausar Thompson",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-108",
+   "matchup": "NO Pelicans at DET Pistons",
+   "venue": "Little Caesars Arena",
+   "time": "7:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -120
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 25.5,
+    "price": -111
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-30",
+   "player": "Dominick Barlow",
+   "prop": "Under 13.5 Pts+Reb",
+   "odds": "-120",
+   "matchup": "PHI 76ers at PHX Suns",
+   "venue": "Mortgage Matchup Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 13.5,
+    "price": -125
+   },
+   "best": {
+    "book": "BetMGM",
+    "line": 13.5,
+    "price": -110
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-30",
+   "player": "Brandin Podziemski",
+   "prop": "Over 16.5 Points",
+   "odds": "-115",
+   "matchup": "HOU Rockets at GS Warriors",
+   "venue": "Chase Center",
+   "time": "10:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 16.5,
+    "price": -120
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 16.5,
+    "price": -110
+   },
+   "oddsAt": "5:35 PM ET"
+  },
   {
    "date": "2026-12-29",
    "player": "Kel'el Ware",
@@ -15,18 +120,8 @@
    "matchup": "MIL Bucks at OKC Thunder",
    "venue": "Paycom Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 27.5,
-    "price": -120
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 27.5,
-    "price": -110
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "31 pts+reb+ast (36 min; OKC 116 MIL 104)"
   },
   {
    "date": "2026-12-29",
@@ -36,18 +131,8 @@
    "matchup": "PHI 76ers at SAC Kings",
    "venue": "Golden 1 Center",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 6.5,
-    "price": -125
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 6.5,
-    "price": -108
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "12 points (22 min; SAC 85 PHI 128)"
   },
   {
    "date": "2026-12-29",
@@ -57,18 +142,8 @@
    "matchup": "ORL Magic at CHA Hornets",
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 7.5,
-    "price": -105
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 7.5,
-    "price": 106
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "9 reb+ast (28 min; CHA 102 ORL 79)"
   },
   {
    "date": "2026-12-29",
@@ -78,18 +153,8 @@
    "matchup": "MIA Heat at DAL Mavericks",
    "venue": "American Airlines Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 2.5,
-    "price": 125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 2.5,
-    "price": 139
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "3 rebounds (24 min; DAL 115 MIA 99)"
   },
   {
    "date": "2026-12-29",
@@ -99,18 +164,8 @@
    "matchup": "ORL Magic at CHA Hornets",
    "venue": "Spectrum Center",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 8.5,
-    "price": 100
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 8.5,
-    "price": 105
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "11 reb+ast (30 min; CHA 102 ORL 79)"
   },
   {
    "date": "2026-12-28",
