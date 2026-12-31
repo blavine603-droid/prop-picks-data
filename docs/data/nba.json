@@ -26,7 +26,7 @@
     "line": 8.5,
     "price": 100
    },
-   "oddsAt": "10:21 AM ET"
+   "oddsAt": "10:23 AM ET"
   },
   {
    "date": "2026-12-31",
@@ -47,7 +47,7 @@
     "line": 18.5,
     "price": -120
    },
-   "oddsAt": "10:21 AM ET"
+   "oddsAt": "10:23 AM ET"
   },
   {
    "date": "2026-12-31",
@@ -68,7 +68,7 @@
     "line": 29.5,
     "price": -113
    },
-   "oddsAt": "10:21 AM ET"
+   "oddsAt": "10:23 AM ET"
   },
   {
    "date": "2026-12-31",
@@ -89,28 +89,28 @@
     "line": 25.5,
     "price": -105
    },
-   "oddsAt": "10:21 AM ET"
+   "oddsAt": "10:23 AM ET"
   },
   {
    "date": "2026-12-31",
-   "player": "AJ Green",
-   "prop": "Under 14.5 Pts+Reb+Ast",
-   "odds": "-112",
-   "matchup": "MIL Bucks at ATL Hawks",
-   "venue": "State Farm Arena",
-   "time": "3:00 PM ET",
+   "player": "Ryan Kalkbrenner",
+   "prop": "Under 5.5 Rebounds",
+   "odds": "+114",
+   "matchup": "SA Spurs at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "1:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 14.5,
-    "price": -115
+    "line": 5.5,
+    "price": -110
    },
    "best": {
-    "book": "FanDuel",
-    "line": 14.5,
+    "book": "ESPN BET",
+    "line": 5.5,
     "price": 100
    },
-   "oddsAt": "10:21 AM ET"
+   "oddsAt": "10:23 AM ET"
   },
   {
    "date": "2026-12-30",
