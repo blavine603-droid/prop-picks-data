@@ -9,108 +9,66 @@
  "picks": [
   {
    "date": "2026-12-31",
-   "player": "Andrew Wiggins",
-   "prop": "Over 8.5 Pts+Reb",
-   "odds": "-103",
-   "matchup": "MIA Heat at OKC Thunder",
-   "venue": "Paycom Center",
-   "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 8.5,
-    "price": -105
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 8.5,
-    "price": 100
-   },
-   "oddsAt": "10:23 AM ET"
-  },
-  {
-   "date": "2026-12-31",
-   "player": "Julian Strawther",
-   "prop": "Under 18.5 Pts+Reb+Ast",
-   "odds": "-124",
-   "matchup": "DEN Nuggets at MIN Timberwolves",
-   "venue": "Target Center",
-   "time": "4:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 18.5,
-    "price": -130
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 18.5,
-    "price": -120
-   },
-   "oddsAt": "10:23 AM ET"
-  },
-  {
-   "date": "2026-12-31",
-   "player": "Dylan Harper",
-   "prop": "Under 29.5 Pts+Reb+Ast",
-   "odds": "-110",
-   "matchup": "SA Spurs at CHA Hornets",
-   "venue": "Spectrum Center",
-   "time": "1:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 29.5,
-    "price": -125
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 29.5,
-    "price": -113
-   },
-   "oddsAt": "10:23 AM ET"
-  },
-  {
-   "date": "2026-12-31",
    "player": "Miles Bridges",
-   "prop": "Under 25.5 Pts+Reb+Ast",
-   "odds": "-106",
+   "prop": "Under 26.5 Pts+Reb+Ast",
+   "odds": "-120",
    "matchup": "NY Knicks at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
-    "line": 25.5,
-    "price": -110
+    "line": 26.5,
+    "price": -130
    },
    "best": {
-    "book": "Hard Rock",
-    "line": 25.5,
-    "price": -105
+    "book": "BetRivers",
+    "line": 26.5,
+    "price": -115
    },
-   "oddsAt": "10:23 AM ET"
+   "oddsAt": "5:35 PM ET"
   },
   {
    "date": "2026-12-31",
-   "player": "Ryan Kalkbrenner",
-   "prop": "Under 5.5 Rebounds",
-   "odds": "+114",
-   "matchup": "SA Spurs at CHA Hornets",
-   "venue": "Spectrum Center",
-   "time": "1:00 PM ET",
+   "player": "Andrew Wiggins",
+   "prop": "Over 5.5 Points",
+   "odds": "-117",
+   "matchup": "MIA Heat at OKC Thunder",
+   "venue": "Paycom Center",
+   "time": "8:00 PM ET",
    "result": null,
    "detail": null,
    "fliff": {
     "line": 5.5,
-    "price": -110
+    "price": -120
+   },
+   "best": {
+    "book": "DraftKings",
+    "line": 5.5,
+    "price": -117
+   },
+   "oddsAt": "5:35 PM ET"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "Maxime Raynaud",
+   "prop": "Over 6.5 Points",
+   "odds": "-127",
+   "matchup": "BKN Nets at SAC Kings",
+   "venue": "Golden 1 Center",
+   "time": "6:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 6.5,
+    "price": -130
    },
    "best": {
     "book": "ESPN BET",
-    "line": 5.5,
-    "price": 100
+    "line": 6.5,
+    "price": -125
    },
-   "oddsAt": "10:23 AM ET"
+   "oddsAt": "5:35 PM ET"
   },
   {
    "date": "2026-12-30",

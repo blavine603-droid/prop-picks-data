@@ -11,7 +11,7 @@
    "date": "2026-12-31",
    "player": "Anders Lee",
    "prop": "Over 1.5 Shots on Goal",
-   "odds": "-120",
+   "odds": "-125",
    "matchup": "COL Avalanche at UTA Mammoth",
    "venue": "Rice-Eccles Stadium",
    "time": "6:00 PM ET",
@@ -22,32 +22,11 @@
     "price": -135
    },
    "best": {
-    "book": "DraftKings",
+    "book": "Hard Rock",
     "line": 1.5,
     "price": -120
    },
-   "oddsAt": "10:23 AM ET"
-  },
-  {
-   "date": "2026-12-31",
-   "player": "Joel Kiviranta",
-   "prop": "Under 0.5 Assists",
-   "odds": "-425",
-   "matchup": "NYR Rangers at DAL Stars",
-   "venue": "American Airlines Center",
-   "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 0.5,
-    "price": -480
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 0.5,
-    "price": -350
-   },
-   "oddsAt": "10:23 AM ET"
+   "oddsAt": "5:35 PM ET"
   },
   {
    "date": "2026-12-29",
