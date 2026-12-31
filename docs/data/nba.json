@@ -1,12 +1,117 @@
 {
- "updated": "Wed, Dec 30, 2026",
- "date": "2026-12-30",
+ "updated": "Thu, Dec 31, 2026",
+ "date": "2026-12-31",
  "record": {
-  "W": 128,
-  "L": 141
+  "W": 131,
+  "L": 143
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2026-12-31",
+   "player": "Andrew Wiggins",
+   "prop": "Over 8.5 Pts+Reb",
+   "odds": "-103",
+   "matchup": "MIA Heat at OKC Thunder",
+   "venue": "Paycom Center",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 8.5,
+    "price": -105
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 8.5,
+    "price": 100
+   },
+   "oddsAt": "10:21 AM ET"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "Julian Strawther",
+   "prop": "Under 18.5 Pts+Reb+Ast",
+   "odds": "-124",
+   "matchup": "DEN Nuggets at MIN Timberwolves",
+   "venue": "Target Center",
+   "time": "4:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 18.5,
+    "price": -130
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 18.5,
+    "price": -120
+   },
+   "oddsAt": "10:21 AM ET"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "Dylan Harper",
+   "prop": "Under 29.5 Pts+Reb+Ast",
+   "odds": "-110",
+   "matchup": "SA Spurs at CHA Hornets",
+   "venue": "Spectrum Center",
+   "time": "1:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 29.5,
+    "price": -125
+   },
+   "best": {
+    "book": "BetRivers",
+    "line": 29.5,
+    "price": -113
+   },
+   "oddsAt": "10:21 AM ET"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "Miles Bridges",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-106",
+   "matchup": "NY Knicks at PHX Suns",
+   "venue": "Mortgage Matchup Center",
+   "time": "9:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -110
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 25.5,
+    "price": -105
+   },
+   "oddsAt": "10:21 AM ET"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "AJ Green",
+   "prop": "Under 14.5 Pts+Reb+Ast",
+   "odds": "-112",
+   "matchup": "MIL Bucks at ATL Hawks",
+   "venue": "State Farm Arena",
+   "time": "3:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 14.5,
+    "price": -115
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 14.5,
+    "price": 100
+   },
+   "oddsAt": "10:21 AM ET"
+  },
   {
    "date": "2026-12-30",
    "player": "Collin Murray-Boyles",
@@ -15,18 +120,8 @@
    "matchup": "WSH Wizards at TOR Raptors",
    "venue": "Scotiabank Arena",
    "time": "7:30 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 15.5,
-    "price": -125
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 15.5,
-    "price": -111
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "16 points (31 min; TOR 113 WSH 100)"
   },
   {
    "date": "2026-12-30",
@@ -36,18 +131,8 @@
    "matchup": "NY Knicks at UTAH Jazz",
    "venue": "Delta Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 12.5,
-    "price": -125
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 12.5,
-    "price": -105
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "32 pts+reb+ast (27 min; UTAH 111 NY 115)"
   },
   {
    "date": "2026-12-30",
@@ -57,18 +142,8 @@
    "matchup": "NO Pelicans at DET Pistons",
    "venue": "Little Caesars Arena",
    "time": "7:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 25.5,
-    "price": -120
-   },
-   "best": {
-    "book": "FanDuel",
-    "line": 25.5,
-    "price": -111
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "21 pts+reb+ast (23 min; DET 115 NO 97)"
   },
   {
    "date": "2026-12-30",
@@ -78,18 +153,8 @@
    "matchup": "PHI 76ers at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 13.5,
-    "price": -125
-   },
-   "best": {
-    "book": "BetMGM",
-    "line": 13.5,
-    "price": -110
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "8 pts+reb (29 min; PHX 123 PHI 117)"
   },
   {
    "date": "2026-12-30",
@@ -99,18 +164,8 @@
    "matchup": "HOU Rockets at GS Warriors",
    "venue": "Chase Center",
    "time": "10:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 16.5,
-    "price": -120
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 16.5,
-    "price": -110
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "26 points (34 min; GS 106 HOU 105)"
   },
   {
    "date": "2026-12-29",
