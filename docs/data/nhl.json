@@ -1,11 +1,11 @@
 {
- "updated": "Thu, Dec 31, 2026",
- "date": "2026-12-31",
+ "updated": "Fri, Jan 1, 2027",
+ "date": "2027-01-01",
  "record": {
   "W": 78,
-  "L": 45
+  "L": 46
  },
- "noPick": null,
+ "noPick": "",
  "picks": [
   {
    "date": "2026-12-31",
@@ -15,18 +15,8 @@
    "matchup": "COL Avalanche at UTA Mammoth",
    "venue": "Rice-Eccles Stadium",
    "time": "6:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 1.5,
-    "price": -135
-   },
-   "best": {
-    "book": "Hard Rock",
-    "line": 1.5,
-    "price": -120
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "L",
+   "detail": "0 SOG (13:57 TOI; COL 1-2 UTA)"
   },
   {
    "date": "2026-12-29",

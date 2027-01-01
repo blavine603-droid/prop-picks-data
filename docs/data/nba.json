@@ -1,12 +1,75 @@
 {
- "updated": "Thu, Dec 31, 2026",
- "date": "2026-12-31",
+ "updated": "Fri, Jan 1, 2027",
+ "date": "2027-01-01",
  "record": {
-  "W": 131,
+  "W": 133,
   "L": 143
  },
  "noPick": null,
  "picks": [
+  {
+   "date": "2027-01-01",
+   "player": "Collin Murray-Boyles",
+   "prop": "Under 25.5 Pts+Reb+Ast",
+   "odds": "-106",
+   "matchup": "LAC Clippers at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 25.5,
+    "price": -110
+   },
+   "best": {
+    "book": "FanDuel",
+    "line": 25.5,
+    "price": -102
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2027-01-01",
+   "player": "Kobe Sanders",
+   "prop": "Under 4.5 Reb+Ast",
+   "odds": "-103",
+   "matchup": "LAC Clippers at TOR Raptors",
+   "venue": "Scotiabank Arena",
+   "time": "7:30 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 4.5,
+    "price": 100
+   },
+   "best": {
+    "book": "Hard Rock",
+    "line": 4.5,
+    "price": 105
+   },
+   "oddsAt": "5:34 PM ET"
+  },
+  {
+   "date": "2027-01-01",
+   "player": "AJ Green",
+   "prop": "Under 12.5 Pts+Ast",
+   "odds": "-120",
+   "matchup": "PHI 76ers at MIL Bucks",
+   "venue": "Fiserv Forum",
+   "time": "8:00 PM ET",
+   "result": null,
+   "detail": null,
+   "fliff": {
+    "line": 11.5,
+    "price": -110
+   },
+   "best": {
+    "book": "ESPN BET",
+    "line": 12.5,
+    "price": -120
+   },
+   "oddsAt": "5:34 PM ET"
+  },
   {
    "date": "2026-12-31",
    "player": "Miles Bridges",
@@ -15,18 +78,8 @@
    "matchup": "NY Knicks at PHX Suns",
    "venue": "Mortgage Matchup Center",
    "time": "9:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 26.5,
-    "price": -130
-   },
-   "best": {
-    "book": "BetRivers",
-    "line": 26.5,
-    "price": -115
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "22 pts+reb+ast (35 min; PHX 121 NY 102)"
   },
   {
    "date": "2026-12-31",
@@ -36,18 +89,8 @@
    "matchup": "MIA Heat at OKC Thunder",
    "venue": "Paycom Center",
    "time": "8:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 5.5,
-    "price": -120
-   },
-   "best": {
-    "book": "DraftKings",
-    "line": 5.5,
-    "price": -117
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "V",
+   "detail": "did not play"
   },
   {
    "date": "2026-12-31",
@@ -57,18 +100,8 @@
    "matchup": "BKN Nets at SAC Kings",
    "venue": "Golden 1 Center",
    "time": "6:00 PM ET",
-   "result": null,
-   "detail": null,
-   "fliff": {
-    "line": 6.5,
-    "price": -130
-   },
-   "best": {
-    "book": "ESPN BET",
-    "line": 6.5,
-    "price": -125
-   },
-   "oddsAt": "5:35 PM ET"
+   "result": "W",
+   "detail": "8 points (25 min; SAC 105 BKN 129)"
   },
   {
    "date": "2026-12-30",
